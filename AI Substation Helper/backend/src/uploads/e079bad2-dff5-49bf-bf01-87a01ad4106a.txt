@@ -1,0 +1,372 @@
+Section 6 - Potential Transformer
+
+6.1 Principle information
+
+6.1 A - Principle of Operation
+
+The IS defines a voltage transformer as one in which “the secondary voltage is substantially proportional to the primary voltage and differs in phase from it by an angle which is approximately zero for an appropriate direction of the connections.”
+
+Potential transformers are instrument transformers used for stepping down the system voltage to a safe value which can be fed to low ratings meters and relays. A voltage transformer is ideally a transformer under no-load conditions where the load current is zero and the voltage drop is only caused by the magnetizing current and is thus negligible. A potential transformer is typically expressed in primary to secondary voltage ratio.
+
+There are three primary applications for which PTs are used: metering (for energy billing and transaction purposes); protection control (for system protection and protective relaying purposes); and load survey (for economic management of industrial loads).
+
+Rule Block: 220 kV Potential Transformer (PT) Name Plate
+Standard: IS 3156 / 1992
+Highest System Voltage: 245 kV
+Nominal System Voltage: 220 kV
+Insulation Level: 460 kV
+R.V.F / Time: 1.2 CONT – 1.5 / 30 SEC
+Frequency: 50 Hz
+Primary Wdg. Volts: 220000 V
+Secondary Wdg. Volts: 110 V
+Core I -- VA / Class: 200 / PS
+Core II -- VA / Class: 50 / PS
+Core III -- VA / Class: 50 / 0.2
+Drawing No.: ME-220-OP1
+Hot Line Washing: SUITABLE
+
+Rule Block: 132 kV Potential Transformer (PT) Name Plate
+Standard: IS 3156 / 1992
+Highest System Voltage: 145 kV
+Nominal System Voltage: 132 kV
+Insulation Level: 275 kV
+R.V.F / Time: 1.2 CONT – 1.5 / 30 SEC
+Frequency: 50 Hz
+Primary Wdg. Volts: 132000 V
+Secondary Wdg. Volts: 110 V
+Core I -- VA / Class: 200 / PS
+Core II -- VA / Class: 50 / PS
+Core III -- VA / Class: 50 / 0.2
+Drawing No.: 132PT-5492-OP2
+Hot Line Washing: SUITABLE
+
+Rule Block: 33kV Potential Transformer (PT) Name Plate
+Standard: IS 3156 / 1992
+Highest System Voltage: 36 kV
+Nominal System Voltage: 33 kV
+Insulation Level: 170 kV
+R.V.F / Time: 1.2 CONT – 1.5 / 30 SEC
+Frequency: 50 Hz
+Primary Wdg. Volts: 33000 V
+Secondary Wdg. Volts: 110 V
+Core I -- VA / Class: 200 / PS
+Core II -- VA / Class: 50 / PS
+Core III -- VA / Class: 50 / 0.2
+Drawing No.: (Not listed)
+Hot Line Washing: SUITABLE
+
+6.1 C- Definitions
+- Rated primary voltage: The primary voltage marked on the rating plate of the voltage transformer. This is the rated voltage of the system whose voltage is required to be stepped down for measurement and protective purposes.
+- Rated secondary voltage: It is the value of secondary voltage marked on the rating plate. This is the voltage at which the meters and protective devices connected to the secondary circuit of the voltage transformer operate.
+- Rated burden: This is the load in terms of volt-amperes (VA) posed by the devices in the secondary circuit on the VT. This includes the burden imposed by the connecting leads. The VT is required to be accurate at both the rated burden and 25% of the rated burden.
+- Accuracy class required: The transformation errors that are permissible, including voltage (ratio) error and phase angle error. Phase error is specified in minutes. Typical accuracy classes are Class 0.5, Class 1 and Class 3. Both metering and protection classes of accuracy are specified. In a metering VT, the VT is required to be within the specified errors from 80% to 120% of the rated voltage. In a protection VT, the VT is required to be accurate from 5% upto the rated voltage factor times the rated voltage.
+- Rated voltage factor: Depending on the system in which the VT is to be used, the rated voltage factors to be specified are different. The table below is adopted from Indian and International standards.
+
+Rated Voltage Factor and Connection Methods:
+
+Rated Voltage Factor 1.2, Rated Time Continuous:
+- Method of connecting primary winding: Between phases in any network.
+- Method of connecting primary winding: Between transformer star-point and earth in any network.
+- Method of connecting primary winding: Between phase and earth in an effectively earthed neutral system.
+
+Rated Voltage Factor 1.5, Rated Time Continuous for 30 seconds (and Factor 1.2 Continuous):
+- (This rule block applies to systems with two factors, 1.2 Continuous and 1.5 for 30 second)
+- Method of connecting primary winding: Between phase and earth in an effectively earthed neutral system.
+
+Rated Voltage Factor 1.9, Rated Time Continuous for 30 seconds (and Factor 1.2 Continuous):
+- (This rule block applies to systems with two factors, 1.2 Continuous and 1.9 for 30 seconds)
+- Method of connecting primary winding: Between phase and earth in a non-effectively earthed neutral system with automatic fault tripping.
+
+Rated Voltage Factor 1.9, Rated Time Continuous for 8 hours (and Factor 1.2 Continuous):
+- (This rule block applies to systems with two factors, 1.2 Continuous and 1.9 for 8 hours)
+- Method of connecting primary winding: Between phase and earth in an isolated neutral system without automatic fault tripping OR in a resonant earthed system without automatic fault tripping.
+
+- Temperature class of insulation: The permissible temperature rise over the specified ambient temperature. Typically, classes E, B and F.
+
+Compared to the conventional transformer, potential transformers or PTs use larger conductor sizes and core. PTs are designed for ensuring the greater accuracy and hence, at the time of designing economy of the material is not considered as main aspect.
+
+PTs are made with special high quality core operating at lower flux densities in order to have small magnetizing current so that no load losses are minimized. Both core and shell type constructions are preferred for PTs. For high voltages, core type PTs are used while shell type is preferred for low voltages.
+
+6.1 E - Types of Potential Transformers
+
+1. On the basis of Construction
+Potential Transformers are classified as Dead Tank Type and Live Tank Type PTs based on their construction. The classification of PT i.e. whether Dead Tank or Live Tank comes from whether the Core and Secondary Winding of PT is located in Dead Tank or Live Tank of PT
+    a. Live Tank PT - The Core and Secondary Winding is housed in the TOP Tank which is at Live Potential ie high voltage hence the name Live Tank PT. The primary winding remains in the top tank.
+    b. Dead Tank PT -The Core and Secondary Winding is housed in the bottom tank which is at zero potential hence the name Dead Tank PT. The primary winding runs down up to the bottom tank and is heavily insulated. The bottom tank is externally earthed.
+
+2. On the basis of Use
+a. Measuring/Metering PTs: It provides analogue signals to meters and instruments. They are usually single core.
+b. Protection PTs: It provides analogue signals to protective relays to enable correct operation under steady state and transient conditions. They are usually multicore.
+
+3. On the basis of Its application
+a. Indoor PTs: Potential transformers designed for mounting inside metal cubicles are knows as indoor PTs. They can be of Tape insulated and Cast Resin (Epoxy, Polyurethene or polycrete)
+type. In terms of constructional aspects.
+b. Outdoor PTs: These PTs are designed for outdoor application. They use transformer oil or any other suitable liquid for insulation and cooling. Oil filled PTs are further classified as (i) Live tank PTs and (ii) Dead tank PTs
+
+Rule Block: 132kV Potential Transformer (PT) Technical Specifications
+1. Manufacturer's type designation: Single phase/ outdoor type / oil/SF6 filled and hermetically sealed
+2. System Neutral Earthing: Solidly earthed
+3. Conforming standard: IEC-60044-2/ IS 3156
+4. Type: Single phase/ outdoor type / oil/SF6 filled and hermetically sealed
+5. Rated frequency: 50Hz
+6. Rated Primary Voltage: 132kV
+7. No. of windings: 3
+8. Rated Secondary Voltage: Winding I (110 V), Winding II (110 V), Winding III (110 V)
+9. Rated Burden: Winding I (200 VA), Winding II (50 VA), Winding III (50 VA)
+10. Accuracy Class: Winding I (3P), Winding II (3P), Winding III (0.2)
+11. Max ratio error with rated burden and 5% normal primary voltage: Within limits as per IS 3156/1992
+12. Max phase angle error with rated burden and 5% normal primary voltage: Within limits as per IS 3156/1992
+13. Quantity of oil: As per drawing enclosed
+14. Temp. rise at 1.1 times rated voltage with rated burden: Within limits as per IS 3156/1992
+15. Rated voltage factor & time: 1.2 cont & 1.5 for 30 sec.
+16. Temperature rise for 1.2 above: Within limits as per IS 3156/1992
+17. One min power frequency dry withstand test voltage (kV RMS): 275 kV (RMS)
+18. One min power frequency wet withstand test voltage (kV RMS): 275 kV (RMS)
+19. 1.2/50 micro sec impulse withstand voltage (kV Peak): 650 kV (peak)
+20. One min power frequency withstand test voltage on secondaries: 3 kV
+21. Minimum creepage distance: 25mm/kV
+22. Protected creepage distance: As per IS 3156
+23. Weight of Oil: As per drawing enclosed
+24. Total weight: As per drawing enclosed
+25. Overall dimensions: As per drawing enclosed
+26. Mounting details: 600 x 600 mm with 30 dia hole
+
+Rule Block: 220kV Potential Transformer (PT) Technical Specifications
+1. Manufacturer's type designation: Single phase/ outdoor type / oil/SF6 filled and hermetically sealed
+2. System Neutral Earthing: Solidly earthed
+3. Conforming standard: IEC-60044-2/ IS 3156
+4. Type: Single phase/ outdoor type / oil/SF6 filled and hermetically sealed
+5. Rated frequency: 50Hz
+6. Rated Primary Voltage: 220kV
+7. No. of windings: 3
+8. Rated Secondary Voltage: Winding I (110 V), Winding II (110 V), Winding III (110 V)
+9. Rated Burden: Winding I (200 VA), Winding II (50 VA), Winding III (50 VA)
+10. Accuracy Class: Winding I (3P), Winding II (3P), Winding III (0.2)
+11. Max ratio error with rated burden and 5% normal primary voltage: Within limits as per IS 3156/1992
+12. Max phase angle error with rated burden and 5% normal primary voltage: Within limits as per IS 3156/1992
+13. Quantity of oil: As per drawing enclosed
+14. Temp. rise at 1.1 times rated voltage with rated burden: Within limits as per IS 3156/1992
+15. Rated voltage factor & time: 1.2 cont & 1.5 for 30 sec.
+16. Temperature rise for 1.2 above: Within limits as per IS 3156/1992
+17. One min power frequency dry withstand test voltage (kV RMS): 460 kV (RMS)
+18. One min power frequency wet withstand test voltage (kV RMS): 460 kV (RMS)
+19. 1.2/50 micro sec impulse withstand voltage (kV Peak): 1050 kV (RMS)
+20. One min power frequency withstand test voltage on secondaries: 3 kV
+21. Minimum creepage distance: 25mm/kV
+22. Protected creepage distance: As per IS 3156
+23. Weight of Oil: As per drawing enclosed
+24. Total weight: As per drawing enclosed
+24. Overall dimensions: As per drawing enclosed
+26. Mounting details: 700 x 700 mm with 30 dia hole
+
+6.2 Factory Acceptance Tests
+
+The IS 3156-1992/2002 specifies some tests to be carried out on Potential Transformers to prove the general qualities and design of a given type of potential transformer in accordance with the requirements of this standard. These tests may be carried out on a prototype :
+Rule Block: Type Tests for Potential Transformers (as per IS 3156 Parts-I to III & IEC 60044-2)
+1. Temperature Rise
+2. Short Circuit Withstand Capability Test
+3. Lightning Impulse test
+4. High voltage Power Frequency Wet Test for Outdoor Type Transformer
+5. Determination Of Errors
+6. RIV Test
+7. Switching Impulse voltage withstand test (for 400kV)
+In case type tests are conducted earlier than 5 years, the tests shall be carried out by manufacturer in the presence of MSETCL representative, free of cost, before submission of equipment drawing for approval
+
+Rule Block: Special Tests for Potential Transformers (as per IS 3156 Parts-I to III & IEC 60044-2)
+1. Chopped Impulse on Primary Winding
+2. Measurement of Capacitance & Dielectric Dissipation Factor
+3. Mechanical Test
+4. Seismic test
+
+Rule Block: Routine/Acceptance Tests for Potential Transformers (as per IS 3156 Parts-I to III & IEC 60044-2)
+1. Verification of Terminal Markings
+2. Power Frequency withstand test on primary windings
+3. Measurement of Capacitance & Dielectric Dissipation Factor
+4. Partial Discharge Measurement
+5. Power Frequency withstand test on Secondary windings
+6. Power Frequency withstand test between sections
+7. Determination of errors
+8. Lightning Impulse Test
+9. Dielectric Test before Temperature rise test
+10. Temperature Rise Test
+11. Dielectric Test after Temperature rise test
+
+6.3 Pre-commissioning Tests (Field Tests)
+
+6.3 A - Insulation Resistance (IR) Test
+Objective: -
+To ensure that each winding of the potential transformer has sufficient insulation resistance with respect to earth (i.e. PT body) and between each other core, IR values to be measured and recorded. Precaution should be taken that the wire connected to line terminal of insulation tester is free from any type of earth. (i.e. from other wire, ground or metallic object etc.).
+
+Procedure
+1. Connect High Voltage Insulation Tester as given in fig 6.3 Al to A4
+2. The voltage range should be selected as per format given below.
+3. Voltage should be injected usually for 1 min, or till the measurement become steady whichever is earlier.
+4. While measuring the IR values between Primary to Earth, the Neutral terminal of primary winding “N” must be disconnected from earth terminal.
+
+KIT DETAILS
+Make & SI. No of testing kit:
+Date of last calibration of the kit:
+Date of Testing/Measurement:
+Ambient temp in °C:
+
+Safety precaution:
+During testing “Do not touch the live Part”. Also, while carrying out the test for Core to Earth and Core to Core measurement, the voltage range on earth tester should be kept at range of I kV.
+
+6.3 B - Voltage Ratio Test
+Objective: -
+The objective of this test is to confirm the correctness of the Voltage ratio at different secondary connections as per rated specifications.
+
+Potential Transformer (PT) Voltage Ratios (Note: The 'sqrt(3)' or 'root 3' indicates these are phase-to-neutral voltages, which is important context for the transformer.)
+For a Primary Voltage of 220/root 3 kV and Secondary Voltage of 110/root 3 kV, the Ratio is 2000.
+For a Primary Voltage of 132/root 3 kV and Secondary Voltage of 110/root 3 kV, the Ratio is 1200.
+For a Primary Voltage of 110/root 3 kV and Secondary Voltage of 110/root 3 kV, the Ratio is 1000.
+For a Primary Voltage of 66/root 3 kV and Secondary Voltage of 110/root 3 kV, the Ratio is 600.
+For a Primary Voltage of 33/root 3 kV and Secondary Voltage of 110/root 3 kV, the Ratio is 300.
+For a Primary Voltage of 11/root 3 kV and Secondary Voltage of 110/root 3 kV, the Ratio is 100.
+
+Procedure: -
+1. Apply 230V or 440V AC voltage in primary of the PT Terminal & Neutral. Measure the applied voltage.
+2. Measure voltage in each secondary Winding.
+3. Calculate the ratio as Primary Voltage
+
+Ratio = Primary Voltage/Secondary Voltage
+
+6.3 C - Polarity Check
+Objective:-
+The objective of this test is to confirm the correctness of markings of secondary windings’ start and end points with respect to primary. Any reversal by mistake will affect the stability of the protection.
+
+Test Procedure:-
+1. An analogue multi-meter having DC mA range is connected with its positive terminal suffixing "a" and negative to terminal suffixing “n” of the PT secondary winding.
+2. DC battery cell is connected to the primary of the PT and neutral terminal “N” in secondary box
+3. When positive of battery is connected to primary terminal of the PT, the meter connected in secondary shows some deflection of the pointer. To ensure the correctness, simultaneous make-break of the positive to primary terminal is carried out.
+	i. If the deflection of the pointer is in forward direction, then polarity markings are correct
+	ii. Else if the deflection of the pointer observed in reverse direction, then polarity markings are in-correct i.e. reverse, which later on needs to be corrected.
+
+Note: If the meter didn’t show any deflection, the connection can be interchange vice-versa, i.e. Meter connected as its positive to Primary and negative to Neutral “N” while DC battery cell in secondary as its positive terminal suffixing “a” and negative to terminal suffixing “n” of the PT secondary winding. Then simultaneous make-break of the positive to primary terminal is carried out.
+
+
+6.3 D - Capacitance and Tan Delta Measurement
+
+Tan Delta, also called Loss Angle or Dissipation Factor testing, is a diagnostic method of testing electrical equipment to determine the integrity of the insulation. This is done to try to predict the remaining life expectancy of the equipment’s.
+
+With the help of this measurement of Dissipation Factor Tan Delta of high voltage insulation the incipient weaknesses in HV insulation can be detected. The most important benefit is to obtain a “Benchmark Reference Reading” of costly HV equipment when the equipment is new, clean, dry and free from impurities.
+
+If the insulation of equipment is free from defects, it approaches the properties of a perfect capacitor. It is very similar to a parallel plate capacitor with the conductor and the neutral being the two plates separated by the insulation material.
+
+In a perfect capacitor, the voltage and current are phase shifted 90 degrees and the current through the insulation is capacitive. If there are impurities in the insulation, like those mentioned above, the resistance of the insulation decreases, resulting in an increase in resistive current through the insulation. It is no longer a perfect capacitor. The current and voltage will no longer be shifted 90 degrees. It will be something less than 90 degrees. The extent to which the phase shift is less than 90 degrees is indicative of the level of insulation contamination, hence quality/reliability. This “Loss Angle” is measured and analyzed.
+
+Dissipation Factor:
+Dissipation factor/ Loss Factor (Tan8) is defined as the ratio of resistive component (Ir) of current to that of capacitive current (Ic) flowing in an insulating material.
+
+Power Factor:
+Power factor is the ratio of resistive current to that of total current. For very low value of resistive currents, values of dissipation factor and power factor are same.
+
+UST
+Test set is connected for un-grounded specimen test mode. This is used when specimen is isolated from earth e.g. Transformer bushings, CTs with test tap, CVTs and CB voltage grading capacitors. The test mode is often used to reduce the effort of stray capacitance losses to ground and to reduce the effect of interference pickup from energized apparatus.
+
+GST
+Test set connected for grounded specimen test mode. This is used when specimen do not have two specific points (isolated from ground) for Tan Delta measurement.
+
+GSTg
+Test set is used to separate the total values of a GST test into separate parts for better analysis. Often this test is used with GST test to confirm the test readings made using the UST mode.
+
+Precautions
+° There should be no joints in testing cables.
+e Test leads should not touch any live part.
+e Never connect the test set to energized equipment.
+e The ground cable must be connected first and removed at last.
+e High voltage plugs should be free from moisture during installation and operation.
+e It should be ensured that whole testing equipment along with operational manual of the kit, testing
+procedures are available at testing site. Testing must be carried out by testing personnel only.
+e After testing with high voltage (10kV), test terminals must be grounded before being touched by any
+personnel.
+
+Testing Procedure:
+Typical arrangement for tan delta measurement is given below in figures
+1. Tan Delta tap to be disconnected from the ground.
+2. High voltage lead from tan 5 kit to be connected to primary (HV) terminal and LV lead to be connected to the Tan Delta test tap.
+3. P1 and P2 to be shorted.
+4. Porcelain surface to be thoroughly cleaned.
+5. Before applying HV, interference is to be nullified using Interference suppression unit (ISU).
+6. Measurements have to be taken in UST test mode with fully automatic test kit.
+7. Measurement to be carried out at 2kV and then at 10kV.
+8. Standard procedure (as specified by the kit manufacturer) for measuring capacitance and tan delta in charged switchyard/ induced voltage conditions should be followed for measurement of capacitance and tan d values.
+
+Make of testing kit:
+Date of calibration:
+Date of Testing/Measurement:
+Ambient temperature:
+
+Permissible Limits Tan Delta 0.007 (max.) and Rate of rise in Tan 5 0.001 per year (max)
+Deviation of Capacitance value from factory value should be within + 5% of the rated value
+1. Since temperature correction factor for Tan 6 depends on make, type and also aging conditions, the correction factors for different types / makes are different. Hence, no standard temperature correction factors can be applied.
+2. In case of violation of Tan-é the test results with temperature are to be referred to Manufacturer.
+
+6.3 E - Magnetizing Current Test
+This test is generally performed with the help of C & Tan 6 kit capable of taking Magnetizing current measurement (e.g. Megger Delta 4000 Test Kit)
+Test procedure:
+1. Test voltages should be as high as possible, but limited to 10 kV. Also note that in many cases the maximum applied voltage is limited by the maximum current output.
+2. Test voltage must always be the same as prior tests if any comparisons are made.
+3. All transformer excitation current tests are conducted in the UST test mode (normally UST-R, using Red low voltage lead).
+4. Temperature corrections are not applied to transformer excitation current tests.
+5. Ensure that the potential transformer is disconnected from the primary source before testing begins.
+6. Remove any fusing on the secondary circuits to prevent any type of back-feeding to the secondary.
+7. Ensure that the case of the potential transformer is securely grounded to a system ground before testing begins.
+8. Ensure the test set is securely grounded.
+9. Record all tests results.
+
+KIT DETAILS
+Make & Sr. No of testing kit:
+Date of calibration:
+Date of Testing/Measurement:
+Ambient temperature:
+
+6.5 - Test Frequency
+
+6.5 A - Various tests frequency chart
+As per the guidelines given by Circular no. MSETCL/CO/Tr.(O&M)/SEA/GTC/5157 Did. 06/05/2014, following are the test frequencies of testing of PTs at various voltage levels.
+
+6.6 Test Results Analysis
+6.6 A - Acceptable limits as per CBIP guidelines
+Rule Block: Acceptable limits as per CBIP guidelines
+1. Insulation Resistance (IR) Values:
+Primary - Earth: Permissible Limit is 1000 M Ohms (minimum). Tested by 5kV/10kV Megger.
+Secondary - Earth: Permissible Limit is 50 M Ohms (minimum). Tested by 0.5kV Megger.
+Control cables: Permissible Limit is 50 M Ohms (minimum). Tested by 0.5kV Megger.
+2. Tan Delta (Tan delta) Measurement:
+Permissible Limit: 0.007
+Rate of rise of Tan Delta: 0.001 per year (maximum).
+Note: Since the temperature correction factor for Tan delta depends on make, type, and aging conditions, no standard temperature error factors can be applied.
+3. Monitoring of Tan Delta (Tan delta):
+Upto 0.007 (with a rise of 0.001 per year): Requires Yearly Monitoring.
+Between 0.007 to 0.011: Requires Half-yearly Monitoring.
+Above 0.011: The required action is to Replace the PT (Potential Transformer).
+
+6.8 Indian Standard For PTs
+Rule Block: List of Standards for Voltage Transformers (Indian)
+1. Indian Standard 3156 (1992): This standard includes:
+	Part 1: General Requirements.
+	Part 2: Measuring Voltage transformers.
+	Part 3: Protective Voltage transformers.
+2. IS 3156: Voltage transformers.
+3. IS-2099: High voltage porcelain bushings.
+4. IS-3347: Dimensions of porcelain transformer bushing.
+5. IS-335: Insulating oil for transformers and switchgears.
+6. IS-3202: Code of practice for climate proofing of electrical equipments.
+7. IS-2147: Degree of protection provided by enclosures for low voltage switchgears and controls.
+8. IEC-186: Voltage transformers.
+9. IEC-815: Porcelain housing for instrument transformers.
+10. IS-3024: Specification for Core Materials.
+11. IS-4146: Application guide for Voltage Transformers.
+
+Rule Block: Other International Standards for Voltage Transformers
+British:
+  1. BS 3841 (Year: 1973)
+  2. BS 7625 (Year: 1993)
+  3. BS 7729 (Year: 1994)
+International Electrotechnical Commission (IEC):
+  - IEC 186 (Year: 1987): The Standard covers general requirements applicable to all voltage transformers; the relevant clauses of service conditions; important definitions.
+Australian:
+  1. AS 1243 (Year: 1982)
+American:
+  1. ANSI C.57.13 (Year: 1978)

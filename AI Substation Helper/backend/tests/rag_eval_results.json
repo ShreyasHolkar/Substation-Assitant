@@ -1,0 +1,22 @@
+[
+  {
+    "id": "test-001",
+    "question": "According to the rules, what is the maximum allowed maintenance interval for a Current Transformer?",
+    "expected": "Maintenance interval is 12 months.",
+    "predicted": "I'm having trouble contacting the AI model right now. Please try again in a moment.",
+    "em": 0,
+    "f1": 0,
+    "precision": 0,
+    "recall": 0
+  },
+  {
+    "id": "test-002",
+    "question": "When should a lightning arrester be replaced?",
+    "expected": "Replace if leakage current exceeds 5 mA or if physical damage is visible.",
+    "predicted": "I'm having trouble contacting the AI model right now. Please try again in a moment.",
+    "em": 0,
+    "f1": 0,
+    "precision": 0,
+    "recall": 0
+  }
+]

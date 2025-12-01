@@ -1,0 +1,14 @@
+[
+  {
+    "id": "test-001",
+    "question": "According to the rules, what is the maximum allowed maintenance interval for a Current Transformer?",
+    "expected_document_ids": ["58a49150-2e2c-4aa8-a471-bbcaafbd4b73"],
+    "expected_answer": "Maintenance interval is 12 months."
+  },
+  {
+    "id": "test-002",
+    "question": "When should a lightning arrester be replaced?",
+    "expected_document_ids": ["715c0b70-bc24-442f-9fe4-86476ddcc2e3"],
+    "expected_answer": "Replace if leakage current exceeds 5 mA or if physical damage is visible."
+  }
+]

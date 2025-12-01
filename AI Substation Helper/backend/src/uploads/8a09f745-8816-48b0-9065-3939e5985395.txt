@@ -1,0 +1,826 @@
+1. POWER TRANSFORMER
+1.1 Principle information
+
+1.1A - Principle of Operation
+
+Transformer is a static device which transfers a. c. electrical power from one circuit to the other at the same
+frequency through magnetic flux linking both the circuit, by electro-magnetic induction. It consisting of two .
+winding_ Primary Winding: Voltage is applied / Power is received & Secondary Winding: Voltage / emf
+is induced or one which delivers power. Both the winding are mutually coupled. All the incoming energy
+transformed from primary circuit into secondary circuit via magnetic circuit.
+
+Since for most transformers either winding may be used as a primary winding or secondary winding,
+common practice is to designate the winding not by the terms of primary and / or secondary, but by the
+terms of high voltage and low voltage based on comparison of rated voltage of the winding.
+
+Transformer Construction
+Fig. No. 1.1 Al- Principle Operation of Transformer
+
+Where:
+
+VP : is the Primary Voltage
+
+Vs : is the Secondary Voltage
+
+Ne : is the Number of Primary Windings
+Ns : is the Number of Secondary Windings
+
+Φ (phi) : is the Flux Linkage
+
+The two coils possess high mutual inductance. If one coil is connected to a source of alternating voltage, an
+alternating flux is set up in the laminated core, most of the which is linked up with the other coil in which it
+produces mutually induced emf (electromotive force).
+According to Faraday’s laws of electromagnetic indication,
+
+e =M di/dt
+Where e =induced emf
+
+M = mutual inductance
+
+If the second circuit is closed, a current flows in it and so electric energy is transferred from first coil
+(primary winding) to the second coil (secondary winding).
+EMF Equation: Primary induced voltage, E1 = 4.44 f Φm N1
+
+The flux linking with the secondary winding induces the voltage whose value depends on the amplitude of
+flux and number of secondary winding turns.
+
+Secondary induced voltage, E2= 4.44 f Φm N2
+
+Where,
+
+f= frequency
+
+Φm = mutual flux
+
+N1 & N2=No. of turns in primary & secondary winding respectively.
+E1/E2=N1/N2 =K, transformation ratio
+
+From the emf equation, it is cleared that for given number of turns and frequency, the flux (and flux density)
+in a core is entirely determined by the applied voltage. The magnitude of the voltage in the secondary coil
+also depends on the number of turns of wire on the two coils. Therefore, any desired value of secondary
+voltage can be attained by using a suitable number of turns.
+
+1.1 B - Name plate details and definitions (As per IS 2026 — Part -1 (15)
+Standard
+IS: 2026 Indian standards or International standard (IEC / IEEE)
+Kind of Transformer
+Power Transformer, Auto Transformer etc.
+Manufacturer’s Name
+Name of the Manufacturer
+Manufacturer’s Serial Number
+Identification of the specific transformer
+Year of Manufacturer
+Manufacturing Year
+Number of Phases
+Single phase / Three phase
+Rated kVA
+For multi-winding transformers, the rated KVA of each winding shall be given i.e. indicate capacity of transformer.
+Rated Frequency
+Frequency at which the transformer is designed to operate, normally it is 50 Hz in India.
+Rated Voltages
+Rated terminal voltage for the primary winding and secondary winding.
+Rated Currents
+Rated line current of the primary and secondary winding.
+Connection Symbol
+Phase rotation and phase angle shift between the high voltage and the low voltage windings.
+Percent Impedance Voltage at Rated Current
+Percent impedance voltage at rated current (measured value corrected to 75°C) and, if necessary, the reference power. The reference power should always be given for multi-winding transformers.
+Type of Cooling
+Type of cooling / Circulation of cooling / External cooling / Circulation of external cooling medium in contact with winding.
+Example: ONAN / ONAF / OFAF.
+Total Mass
+Mass of core and winding to facilitate un-tanking and shipping.
+Mass and Volume of Insulating Oil
+Quantity of oil.
+
+Additional Information to be Given in Certain Cases
+
+a. Temperature Class of Insulation
+For dry type transformers.
+
+b. Temperature Rise
+Average winding temperature rise above ambient temperature at rated KVA.
+
+c. Transportation Mass
+For transformer exceeding 5 tonnes total mass.
+
+d. Untanking Mass
+For transformer exceeding 5 tonnes total mass.
+
+e. Indication of the Winding
+Winding connection diagram to show the relative location of bushing and internal terminals.
+
+f. Table Giving the Tapping Voltage, Current etc.
+Chart that shows the voltage, current and connection of each tap changer position and tapping range up to ±5%.
+The table may be limited to the tapping voltages and the values of impedance may be limited to the values on the principal tapping.
+
+g. Impulse Levels
+Full wave BIL (Basic Insulation Level) in kilovolts of the line and neutral terminals.
+
+1.1 C - Sample Name Plate
+1. 400/132 kV 200 MVA ICT
+
+| Parameter                 | ONAN   | ONAF    | OFAF     |
+| ------------------------- | ------ | ------- | -------- |
+| **Rated kVA**             | 120000 | 160000  | 200000   |
+| **Rated kVA LV**          | 40000  | 53333.3 | 66666.67 |
+| **Volts at No Load (HV)** | 400000 | 400000  | 400000   |
+| **Volts at No Load (IV)** | 132000 | 132000  | 132000   |
+| **Volts at No Load (LV)** | 20000  | 20000   | 20000    |
+| **Amperes (HV)**          | 173.2  | 230.9   | 288.7    |
+| **Amperes (IV)**          | 549.9  | 699.8   | 874.8    |
+| **Amperes (LV)**          | 1154.7 | 1539.6  | 1924.5   |
+
+Phases: 3
+Frequency: 50 Hz
+
+Impedance Voltage (Taps):
+
+Tap 1: 10.76%
+
+Tap 9: 11.91%
+
+Tap 17: 15.21%
+
+Voltage Ratios:
+
+HV–IV: 41.50%
+
+IV–LV: 27.26%
+
+Vector Group: YNa0d11
+
+Weights:
+
+Core & Winding: 127300 kg
+
+Tank & Fitting: 43000 kg
+
+Weight of Oil: 72200 kg
+
+Total Weight: (Not specified)
+Shipping Weight Without Oil: (Not specified)
+
+Insulation Level:
+
+HV: (Not specified)
+
+IV: (Not specified)
+
+LV: LI 125 AC 95
+
+Volume of Oil (Litres): (Not specified)
+
+Guarantee Maximum Temperature Rise:
+
+Oil: 50°C
+
+Winding: 60°C
+
+Drawing No.: 9-200000A/2
+Maker’s Serial No.: (Not specified)
+Year of Manufacture: (Not specified)
+Customer’s Reference: P.O. No. SP/L-247/T-0509/1011/001500 Dated 16.07.2012
+
+OR
+The transformer described operates at a frequency of 50 Hz and uses three types of cooling methods — ONAN, ONAF, and OFAF. Under ONAN cooling, the rated capacity is 120,000 kVA. With ONAF cooling, the rating increases to 160,000 kVA, and with OFAF cooling, it reaches 200,000 kVA. The corresponding low-voltage side ratings are 40,000 kVA, 53,333.3 kVA, and 66,666.67 kVA respectively.
+
+The voltage ratings at no load are as follows: for the high-voltage (HV) winding, the voltage is 400,000 volts across all cooling types; for the intermediate-voltage (IV) winding, it is 132,000 volts; and for the low-voltage (LV) winding, it is 20,000 volts.
+
+The rated currents vary depending on the winding and cooling type. For the high-voltage winding, the current values are 173.2 A (ONAN), 230.9 A (ONAF), and 288.7 A (OFAF). For the intermediate-voltage winding, the current values are 549.9 A, 699.8 A, and 874.8 A respectively. For the low-voltage winding, the corresponding currents are 1154.7 A, 1539.6 A, and 1924.5 A.
+
+The transformer has three phases and a vector group designation of YNa0d11. The impedance voltage for the different tap positions is listed as 10.76% at Tap 1, 11.91% at Tap 9, and 15.21% at Tap 17. The voltage ratios are 41.50% between the high-voltage and intermediate-voltage windings (HV–IV) and 27.26% between the intermediate-voltage and low-voltage windings (IV–LV).
+
+Regarding weight, the core and winding assembly weighs 127,300 kilograms, while the tank and fittings weigh 43,000 kilograms. The weight of the insulating oil is 72,200 kilograms. The total shipping weight without oil is not specified in the data.
+
+The insulation level for the low-voltage winding is indicated as LI 125 AC 95, while the insulation levels for the high-voltage and intermediate-voltage windings are not mentioned. The maximum guaranteed temperature rise is specified as 50°C for the oil and 60°C for the winding under rated operating conditions.
+
+The drawing number of this transformer is 9-200000A/2, and the customer reference is listed as Purchase Order No. SP/L-247/T-0509/1011/001500, dated 16th July 2012. The manufacturer’s serial number and year of manufacture are not specified in the document.
+
+Transformer Tap Data
+| Tap No.  | Terminal No. | Voltage (V) | Current (A) at 120 MVA | Current (A) at 160 MVA | Current (A) at 200 MVA |
+| -------- | ------------ | ----------- | ---------------------- | ---------------------- | ---------------------- |
+| 1 (Max)  | 2.1–12       | 440000      | 157.5                  | 209.9                  | 262.4                  |
+| 2        | 2.1–11       | 435000      | 159.3                  | 212.4                  | 265.4                  |
+| 3        | 2.1–10       | 430000      | 161.1                  | 214.8                  | 268.5                  |
+| 4        | 2.1–9        | 425000      | 163.0                  | 217.4                  | 271.7                  |
+| 5        | 2.1–8        | 420000      | 165.0                  | 219.9                  | 274.9                  |
+| 6        | 2.1–7        | 415000      | 166.9                  | 222.6                  | 278.2                  |
+| 7        | 2.1–6        | 410000      | 169.0                  | 225.3                  | 281.6                  |
+| 8        | 2.1–5        | 405000      | 171.1                  | 228.0                  | 285.1                  |
+| 9a       | 2.1–4        | 400000      | 173.2                  | 230.9                  | 288.7                  |
+| 9b       | 2.1–3        | 400000      | 173.2                  | 230.9                  | 288.7                  |
+| 9c       | 2.1–12       | 400000      | 173.2                  | 230.9                  | 288.7                  |
+| 10       | 2.1–11       | 395000      | 175.4                  | 233.9                  | 292.3                  |
+| 11       | 2.1–10       | 390000      | 177.6                  | 236.9                  | 296.1                  |
+| 12       | 2.1–9        | 385000      | 180.0                  | 239.9                  | 299.9                  |
+| 13       | 2.1–8        | 380000      | 182.3                  | 243.1                  | 303.9                  |
+| 14       | 2.1–7        | 375000      | 184.8                  | 246.3                  | 307.9                  |
+| 15       | 2.1–6        | 370000      | 187.2                  | 249.3                  | 312.1                  |
+| 16       | 2.1–5        | 365000      | 189.8                  | 253.1                  | 316.4                  |
+| 17 (Min) | 2.1–4        | 360000      | 192.5                  | 256.6                  | 320.8                  |
+
+OR
+
+The transformer has multiple tap positions that allow adjustment of voltage and current according to operational requirements. The data corresponds to a three-phase transformer operating at different power ratings of 120 MVA, 160 MVA, and 200 MVA. The intermediate voltage is 132,000 volts.
+
+At Tap 1 (maximum position), the terminal number is 2.1–12, and the voltage is 440,000 volts. The corresponding current values are 157.5 amperes at 120 MVA, 209.9 amperes at 160 MVA, and 262.4 amperes at 200 MVA.
+
+At Tap 2, with terminal number 2.1–11, the voltage is 435,000 volts, and the current readings are 159.3 A, 212.4 A, and 265.4 A for 120 MVA, 160 MVA, and 200 MVA respectively.
+For Tap 3 (terminal 2.1–10), the voltage is 430,000 volts and the corresponding currents are 161.1 A, 214.8 A, and 268.5 A.
+At Tap 4 (terminal 2.1–9), the voltage decreases to 425,000 volts, with currents of 163.0 A, 217.4 A, and 271.7 A.
+At Tap 5 (terminal 2.1–8), the voltage is 420,000 volts, and the current values are 165.0 A, 219.9 A, and 274.9 A.
+
+For Tap 6 (terminal 2.1–7), the voltage is 415,000 volts, and the corresponding currents are 166.9 A, 222.6 A, and 278.2 A.
+At Tap 7 (terminal 2.1–6), the voltage is 410,000 volts and the current readings are 169.0 A, 225.3 A, and 281.6 A.
+At Tap 8 (terminal 2.1–5), the voltage is 405,000 volts with currents of 171.1 A, 228.0 A, and 285.1 A.
+
+For Tap 9, there are three sub-taps — 9a, 9b, and 9c — all operating at a voltage of 400,000 volts. The terminal numbers are 2.1–4, 2.1–3, and 2.1–12 respectively. In each case, the current values remain constant at 173.2 amperes for 120 MVA, 230.9 amperes for 160 MVA, and 288.7 amperes for 200 MVA.
+
+At Tap 10 (terminal 2.1–11), the voltage is 395,000 volts, and the corresponding current readings are 175.4 A, 233.9 A, and 292.3 A.
+At Tap 11 (terminal 2.1–10), the voltage is 390,000 volts with currents of 177.6 A, 236.9 A, and 296.1 A.
+For Tap 12 (terminal 2.1–9), the voltage is 385,000 volts and the current values are 180.0 A, 239.9 A, and 299.9 A.
+At Tap 13 (terminal 2.1–8), the voltage is 380,000 volts, and the currents are 182.3 A, 243.1 A, and 303.9 A.
+At Tap 14 (terminal 2.1–7), the voltage is 375,000 volts, and the corresponding current readings are 184.8 A, 246.3 A, and 307.9 A.
+
+At Tap 15 (terminal 2.1–6), the voltage reduces further to 370,000 volts, with currents of 187.2 A, 249.3 A, and 312.1 A.
+For Tap 16 (terminal 2.1–5), the voltage is 365,000 volts, and the currents are 189.8 A, 253.1 A, and 316.4 A.
+Finally, at Tap 17 (minimum position), the terminal number is 2.1–4, and the voltage reaches 360,000 volts. The current readings at this lowest tap are 192.5 amperes for 120 MVA, 256.6 amperes for 160 MVA, and 320.8 amperes for 200 MVA.
+
+| CORE   | RATIO     | CLASS | BURDEN | Vk Min. (volt) | Im (mA) @ Vk/2 | Rct Max. (ohms) | PURPOSE  | CT LOCATION      |
+| ------ | --------- | ----- | ------ | -------------- | -------------- | --------------- | -------- | ---------------- |
+| 1      | 1000/1    | PS    | ————   | 600            | 30             | 5               | REF      | HV, IV & Neutral |
+| 2      | 1000/1    | 0.5   | 20 VA  | ————           | ————           | ————            | METERING | IV & Neutral     |
+| WTI CT | 321.5/1.5 | 5     | 7.5 VA | ————           | ————           | ————            | WTI      | HV W Phase       |
+| WTI CT | 876.1/1.5 | 5     | 7.5 VA | ————           | ————           | ————            | WTI      | IV W Phase       |
+| WTI CT | 1926/1.5  | 5     | 7.5 VA | ————           | ————           | ————            | WTI      | LV W Phase       |
+
+OR
+Core 1 has a ratio of 1000/1, class PS, and is used for REF (restricted earth fault protection). It has a Vk minimum voltage of 600 volts, an excitation current (Im) of 30 mA at half Vk, and a maximum resistance (Rct) of 5 ohms. Its CT locations are HV, IV, and Neutral.
+
+Core 2 also has a ratio of 1000/1 but belongs to class 0.5, with a burden of 20 VA, and is used for metering purposes, located at IV and Neutral.
+
+The WTI CTs (used for winding temperature indication) have ratios of 321.5/1.5, 876.1/1.5, and 1926/1.5, each of class 5, with a burden of 7.5 VA. They are used in HV W Phase, IV W Phase, and LV W Phase, respectively.
+
+Transformer Specification (as per IS 2026-1981)
+The transformer, identified by maker serial number M-57/2, is designed and manufactured according to the IS 2026-1981 standard. It employs an ONAN/ONAF cooling system, which allows for both oil natural air natural and oil natural air forced cooling modes.
+
+The transformer has rated power capacities of 80,000/100,000 kVA on the high-voltage (HV) side and 40,000/50,000 kVA on both the low-voltage sides LV1 and LV2. The no-load voltages are 220,000 volts for the HV winding and 33,000 volts each for the LV1 and LV2 windings.
+
+In terms of current, the transformer carries 210.0 amperes at 80 MVA and 262.4 amperes at 100 MVA on the HV side. On both the LV1 and LV2 sides, the current ratings are 699.8 amperes at 40 MVA and 874.8 amperes at 50 MVA. The transformer is a three-phase unit operating at a frequency of 50 hertz.
+
+At an operating temperature of 75 degrees Celsius, the impedance voltages vary depending on the tap setting. At Tap No. 1, the impedance voltage between HV and LV1 is 14.118 percent, and between HV and LV2 is 14.260 percent. At Tap No. 9, the impedance voltages are 13.813 percent for HV to LV1 and 13.964 percent for HV to LV2. At Tap No. 17, the corresponding impedance voltages are 13.748 percent for HV to LV1 and 13.820 percent for HV to LV2.
+
+The transformer has a mass of 80,000 kilograms for the core and winding assembly, while the tank and fittings together weigh 30,000 kilograms. The oil used in the transformer has a total mass of 45,500 kilograms and a volume of 52,000 liters. The complete transformer has a total weight of 155,500 kilograms, and its transportation mass without oil is 100,000 kilograms.
+
+This transformer was manufactured in the year 2011. The corresponding diagram reference number is TD/1457/A3, and the customer reference number is LOA NO-SP/T-0506/1210 dated 03 June 2011.
+
+Guaranteed Maximum Temperature Rise in Oil/Wdg over an Ambient of 50°C
+Connection Symbol: YNyn0yn0
+The transformer’s guaranteed maximum temperature rise in oil and winding is measured over an ambient temperature of 50°C, with a connection symbol of YNyn0yn0. The following data represent the relationship between tap positions, voltage levels, and current ratings for both high-voltage (HV) and low-voltage (LV) windings under ONAN and ONAF cooling conditions.
+
+At tap position 1, the voltage across the HV winding (1U-1V-1W) is 242,000 volts, and the corresponding HV current under ONAF cooling is 238.56 amperes.
+
+At tap position 2, the HV voltage is 239,250 volts, with an HV current of 241.30 amperes.
+
+At tap position 3, the HV voltage measures 236,500 volts, and the HV current increases slightly to 244.00 amperes.
+
+At tap position 4, the HV voltage drops to 233,750 volts, and the HV current is 246.98 amperes.
+
+At tap position 5, the HV voltage is 231,000 volts, and the HV current is 249.92 amperes.
+
+At tap position 6, the HV voltage becomes 228,250 volts, with a current of 252.92 amperes.
+
+At tap position 7, the HV voltage is 225,500 volts, and the HV current is 256.02 amperes.
+
+At tap position 8, the HV voltage is 222,750 volts, and the HV current increases to 259.18 amperes.
+
+At tap position 9a, the HV voltage is 220,000 volts, and the HV current is 262.42 amperes.
+
+At tap position 9b, the HV voltage remains at 220,000 volts, but the LV-1 and LV-2 windings each have voltages of 33,000 volts across their terminals. At this tap, the HV current remains 262.42 amperes, while both LV-1 and LV-2 currents are 874.8 amperes under ONAF cooling.
+
+At tap position 9c, the HV voltage remains 220,000 volts, and the HV current continues at 262.42 amperes.
+
+At tap position 10, the HV voltage decreases to 217,250 volts, and the HV current rises to 265.74 amperes.
+
+At tap position 11, the HV voltage is 214,500 volts, and the HV current reaches 269.14 amperes.
+
+At tap position 12, the HV voltage falls to 211,750 volts, with a corresponding HV current of 272.64 amperes.
+
+At tap position 13, the HV voltage is 209,000 volts, and the HV current measures 276.22 amperes.
+
+At tap position 14, the HV voltage further drops to 206,250 volts, with an HV current of 279.90 amperes.
+
+At tap position 15, the HV voltage is 203,500 volts, and the HV current increases to 283.70 amperes.
+
+At tap position 16, the HV voltage is 200,750 volts, and the HV current rises to 287.58 amperes.
+
+Finally, at tap position 17, the HV voltage reaches 198,000 volts, and the HV current attains 291.58 amperes.
+
+Throughout all tap positions, the HV tapping connections vary between U-V-W combinations ranging from 2-12 at the highest voltage tap to 2-4 at the lowest voltage tap, indicating the adjustment range of the on-load tap changer (OLTC).
+
+1.1 D - Constructional Information
+Fig. No. 1.1 D1 - Constructional information of Transformer
+Transformer is basically divided in Three Parts:
+
+a) Tank: The tank gives mechanical protection to the windings and weather protection. It holds the
+insulating oil that insulates the windings and acts as a cooling agent. Transformer is housed in tank.
+The Tank is made up of Galvanized Iron or structural steel sheet.
+The shape and size of tank depends upon:
+
+i) Mininimum Electrical Clearance
+ii) Proper shaping to reduce oil quantity.
+iii) Transportable Profile to be suitable for loading on rail or road trailers.
+iv) Transportable weight.
+
+b) Core: In an electrical power transformer, there are primary, secondary and may be tertiary windings.
+The performance of a transformer mainly depends upon the flux linkages between these windings.
+For efficient flux linking between these windings, one low reluctance magnetic path common to all
+windings should be provided in the transformer. This low reluctance magnetic path in transformer is
+known as core of transformer.
+
+c) Windings: The windings consist of the current-carrying conductors wound around the sections of the
+core, and these must be properly insulated, supported and cooled to withstand operational and test
+conditions.
+
+Types of windings are:
+
+Choice Of Winding largely depend upon the rating of the Winding.
+
+a) Crossover Winding
+
+b) Helical Windings
+
+c) Dise coils
+
+d) Sandwich coils
+
+1.1 E- Types of Transformer
+Power Transformers generally categories as: Core Type and Shell Type.
+
+These two types are distinguished from each other by the manner in which the primary and secondary coils
+are place around the steel core.
+
+Core type - In core type transformer it has two vertical legs or limbs with two horizontal sections named
+yoke. Core is rectangular in shape with a common magnetic circuit. Cylindrical coils (HV & LV) are placed
+on both the limbs. In General core type of construction are used in 1) Power Transformer 2) ICT
+
+Shell type transformer- It has a central limb and two outer limbs. Both HV, LV coils are placed on the
+central limb. Double magnetic circuit is present. In General shell type of construction are used in Reactors /
+Single phase ICT.
+
+1.1 F - Vector Group of Transformer
+Vector group is symbols which help to identify the Terminal Connections of the windings, Phase displacement
+and phasor diagram of a transformer.
+
+Phase Displacement: It is the angular displacement between the vectors representing the voltages induced
+between the high voltage and low voltage terminals of the respective phases.
+
+Phase notification & symbols:
+
+Three Phases are identified as (a) R, Y, B (b) A, B, C (c) U, V, W.
+
+HV winding is marked in capital Letter such as “R/Y/B” or “1A /1B/1C” or LU/1V/1W.
+
+LV winding is marked in small letters such as “r/y/b” or “2A/2B/2C” or 2U/2V/2W.
+
+For 3 winding transformer the MV is marked with letter “2A/2B/2C” and LV is marked with “3A/3B/3C”.
+
+Position of Terminals: For Three phase transformer when facing HV Side of the Transformer the terminal
+N,R,Y,B are located from left to right and when facing Low voltage side of transformer b, y, t, n from left to
+right.
+
+For a typical two winding transformer vector symbol:
+
+First Letter denotes HV Winding Connection.
+
+Second Letter denotes LV Winding Connection.
+
+Third Letter denotes phase displacement in clock hour number.
+
+For a Three Winding transformer vector symbol:
+
+First Letter denotes HV Winding Connection.
+
+Second Letter denotes MV Winding Connection.
+
+Third Letter denotes LV Winding Connection.
+
+Fourth Letter denotes phase displacement in clock hour number.
+
+Following are the groups which are frequently seen in practice and winding connection designation are
+follows
+Phase Displacement and Clock Number
+| **Group No.** | **Phase Displacement** | **Clock No.** |
+| ------------- | ---------------------- | ------------- |
+| 1             | 0 degrees              | 0             |
+| 2             | 180 degrees            | 6             |
+| 3             | -30 degrees            | 1             |
+| 4             | +30 degrees            | 11            |
+
+Winding Connections and Designations
+| **Winding** | **Winding Connection** | **Designation** |
+| ----------- | ---------------------- | --------------- |
+| HV          | DELTA                  | D               |
+| HV          | STAR                   | Y               |
+| HV          | INTERCONNECTED STAR    | Z               |
+| LV          | DELTA                  | d               |
+| LV          | STAR                   | y               |
+| LV          | INTERCONNECTED STAR    | z               |
+| —           | Neutral                | N / n           |
+| —           | Auto transformer       | a               |
+
+OR
+There are four groups based on the phase displacement between the high-voltage and low-voltage windings:
+
+Group 1 has a phase displacement of 0 degrees, corresponding to Clock No. 0.
+Group 2 has a phase displacement of 180 degrees, corresponding to Clock No. 6.
+Group 3 has a phase displacement of -30 degrees, corresponding to Clock No. 1.
+Group 4 has a phase displacement of +30 degrees, corresponding to Clock No. 11.
+
+The winding connections and their respective designations are as follows:
+
+For the High Voltage (HV) winding:
+Delta connection is designated by D.
+Star connection is designated by Y.
+Interconnected Star connection is designated by Z.
+
+For the Low Voltage (LV) winding:
+
+Delta connection is designated by d.
+Star connection is designated by y.
+Interconnected Star connection is designated by z.
+
+In addition:
+
+Neutral is represented by the symbol N (for HV) or n (for LV).
+Auto transformers are designated by the letter a.
+Convention adopted internationally to indicate phase displacement is to use a figure which represents
+the hours in a clock.
+
+Minutes hand represents phase to neutral voltage phasor for HV Winding and is always at 12 O’clock.
+Hours hand represents phase to neutral voltage phasor for LV winding.
+
+Vector group can be read as: Direction of Motion is anticlockwise. This is most common way of denoting.
+This should be used in practice.
+
+Reference is considered as HV Winding (Stationary).
+
+Relative motion of LV winding (Moving) is considered.
+Example:
+
+1. Dy11 represents "Star connected LV is Leading Delta connected HV by 30deg."
+2. Yd1 represents "Delta connected LV is Lagging Star connected HV by 30 deg."
+3.  Ynydl represents “Three winding transformer with Delta connected LV lagging Star connected
+neutral earthed HV & star connected MV which are in phase with each”
+
+Another way of reading is: Considering Motion in direction of clock.
+
+Example:
+
+1. Dy11 represents "Delta connected HV is Leading Star connected LV Winding by 30 deg."
+2. Yd1 represents "Star connected HV is Lagging delta connected LV Winding by 30 deg."
+3. Ynyd1 represents "Three winding transformer with Star connected neutral earthed HV, star connected
+MV which are in phase with each other but Lagging LV by 30 deg."
+
+1.1 G Technical Specifications used in MSETCI
+The transformer shall conform to the PRINCIPAL TECHNICAL PARAMETERS indicated as below.
+420 kV Class Transformers
+
+200 MVA, 400/√3 / 220/√3 / 20 kV (1 Ø)
+he transformer is a 200 MVA, 420 kV class, three-phase (auto) interconnecting transformer, suitable for outdoor installation. It is mounted on wheels placed on rails, making it mobile for maintenance or relocation purposes. The transformer operates at a rated system frequency of 50 Hz.
+
+It has a voltage class of 420 kV and a voltage ratio of 400/√3, 220/√3, and 20 kV (single phase). It is designed for single-phase operation, which together can be configured for three-phase operation in bank formation. The transformer has auto-transformer windings with tertiary winding.
+
+The type of cooling used includes ONAN (Oil Natural Air Natural), ONAF (Oil Natural Air Forced), and OFAF (Oil Forced Air Forced) systems. The MVA ratings corresponding to these cooling methods are as follows: ONAN cooling is rated at 60%, ONAF cooling at 80%, and OFAF cooling at 100%.
+
+In terms of electrical configuration, the high-voltage (HV) winding is connected in a star configuration (after three-phase bank formation), the intermediate-voltage (IV) winding operates in auto connection, and the low-voltage (LV) winding is connected in a delta configuration (after three-phase bank formation).
+
+The connection symbol (vector group) for all transformers is YNa0d11, applicable after three-phase bank formation. The system is effectively solidly earthed, ensuring safe grounding.
+
+The percentage impedance and voltage on the normal tap at rated MVA (constant percentage type) are as follows:
+
+HV to IV: 12.15 ± 10%
+
+HV to LV: 40 ± 15%
+
+IV to LV: 60 ± 15%
+
+The transformer has an ohmic value of HV/IV short circuit impedance as viewed from the HV side. The maximum voltage tapping corresponds to an impedance of 45.7 ± 10% ohms, while the minimum voltage tapping is 34.2 ± 10% ohms.
+
+The continuous loading of the winding for both HV and LV sides should not exceed the rated capacity. The tertiary winding is suitable for no-load operation and can handle loading up to its rated capacity with either reactive or capacitive load, or both.
+
+The tap changing gear is of on-load type and is provided on the series winding immediately before the IV tapping point for HV compensation. The tap range is -10% to +10% with a step voltage of 1.35%.
+
+Regarding overvoltage operating capability and duration, the transformer can withstand 125% of the rated voltage for 60 seconds and 140% of the rated voltage for 5 seconds.
+
+The minimum air core reactance of HV windings is specified as 20 ohms, while the minimum knee point voltage is 110% of the rated voltage.
+
+For flux density, the maximum flux density in any part of the core and yoke at rated MVA, normal voltage, and frequency under 10 percent continuous overvoltage conditions shall not exceed 1.9 Tesla. Even when the transformer operates at the lowest tap position (tap no. 1) with 1.1 times the rated voltage, the maximum flux density shall still not exceed 1.9 Tesla.
+
+The insulation levels for windings are defined as follows:
+
+For a 1.3/50 microsecond wave shape lightning impulse withstand, the voltages are 1300 kV for HV, 550 kV for IV, and 125 kV for LV.
+
+The power frequency voltage withstand is set to match the partial discharge measurement standards, with HV, IV, and LV levels commensurate with the transformer’s insulation coordination.
+
+The switching impulse withstand voltage is 1050 kV for the HV side.
+
+The type of winding insulation is graded for HV and IV windings, and full insulation for the LV winding.
+
+The transformer can withstand a short circuit current of 50 kA for 3 seconds. For design purposes, the through-fault current is considered limited by the transformer’s self-impedance.
+
+At a test voltage of 364 kV rms to ground, the maximum partial discharge level should not exceed 500 pico-coulombs.
+
+The noise level at rated voltage and frequency conforms to NEMA standard TR-1.
+
+The maximum permissible temperature rise over the specified ambient temperature is as follows:
+
+For oil top temperature measured by thermometer: 50°C
+
+For winding temperature measured by resistance: 60°C
+
+The minimum clearance in air for the transformer is specified as follows:
+For the high-voltage (HV) side, the phase-to-phase clearance should be 4000 mm, and the phase-to-ground clearance should be 3500 mm.
+For the intermediate-voltage (IV) side, the phase-to-phase clearance should be 2000 mm, and the phase-to-ground clearance should be 1800 mm.
+For the low-voltage (LV) side, the phase-to-phase clearance should be 700 mm, and the phase-to-ground clearance should be 660 mm.
+It is noted that a reduction in phase-to-earth clearance for HV by up to 200 mm is acceptable near the equalizer pipe emerging from the bushing turret.
+
+The terminals are defined as follows:
+The HV winding line end uses a 420 kV class OIP condenser bushing, while the IV winding line end (220 kV) uses a 245 kV class OIP condenser bushing.
+The neutral end for the HV/IV winding is fitted with a 36 kV porcelain bushing.
+The LV winding uses a 52 kV class OIP condenser bushing with a center-to-center spacing of 1000 mm.
+
+The minimum visual corona extinction voltage for the HV terminal is 320 kV rms.
+The maximum radio interference voltage level at 1 MHz and 1.1 times the maximum rms phase-to-ground voltage for the HV terminal connector is 500 microvolts.
+
+The cooling equipment consists of two banks, each rated at 50% capacity. Each bank includes an adequate number of pumps, with one pump on standby for each bank. Similarly, there are an adequate number of fans, with one standby fan included in each bank.
+
+The bushing specifications are as follows:
+For the HV, IV, and LV windings, the current ratings are 1250 A, 2000 A, and 4000 A respectively. The 1.35/50 microsecond lightning impulse withstand voltage levels are 1425 kV for HV, 1050 kV for IV, and 250 kV for LV. The switching impulse withstand voltage is 1050 kVP for HV, while the one-minute power frequency withstand voltage is 630 kV rms for HV, 460 kV rms for IV, and 95 kV rms for LV. The creepage distances are 10,500 mm for HV, 6,125 mm for IV, and 1,300 mm for LV.
+
+For bushing current transformers (CTs) meant for the purchaser’s use and restricted earth fault (E/F) protection, single-phase ring-type turret-mounted CTs are provided for both HV and IV side bushings only.
+The current ratio is 2000/1 A for both HV and IV CTs. The knee point voltage is 600 V, the accuracy class is PS, and the maximum secondary resistance is 5 ohms. The turns ratio is identical for both HV and IV CTs, and the number of cores is one for each.
+
+For the HV neutral side current transformer (CT) used by the owner, a single-phase outdoor-mounted type will be employed. There will be one CT provided per three-phase bank, along with one spare unit for single-phase operation. The CT will be designed for a voltage class of 36 kV and will include two cores. Core 1 will serve the purpose of restricted earth fault (REF) protection, while Core 2 will be used for metering through the Transformer Monitoring and Control Terminal System (TMCTS).
+
+The turn ratio for Core 1 will match the ratio provided on the HV and IV side bushing CTs of the three-phase bank used for REF protection. Core 2 will have a turn ratio of 1000/1 A for metering purposes. The knee point voltage will be 600 V for Core 1, while Core 2 will not have a specified value. In terms of accuracy, Core 1 will be of class PS, and Core 2 will be of class 0.5. The maximum secondary winding resistance will be 5 ohms for Core 1, and again, Core 2 will not have a specified value.
+
+The burden for Core 1 will not be applicable, while Core 2 will have a burden of 20 VA. The CT will be installed in the neutral lead before connection to the station earth. The detailed mounting arrangement will be determined by the manufacturer, and all necessary equipment for this setup will be included within the bidder’s scope.
+
+For the IV side, a bushing CT will be provided for load measurement. This CT will be of single-phase, turret-mounted type, having a current ratio of 2000/1 A, a burden of 20 VA, an accuracy class of 0.5, and a single core design.
+
+The bimetallic terminal connectors to be supplied by the tenderer for jumper connection will be of the following specifications:
+For the HV terminal, they should be suitable for twin moose or AAAC 560 sq.mm conductors with a sub-conductor spacing of 450 mm, allowing for both vertical and horizontal take-off (universal type).
+For the IV terminal, they should be suitable for twin moose or AAAC 560 sq.mm conductors with a spacing of 350 mm, again supporting vertical or horizontal take-off (universal type).
+For the LV terminal, an expansion-type connector suitable for a 4-inch IPS tube and horizontal take-off will be used.
+
+Note:
+
+HV: High voltage (Primary)
+IV: Intermediate voltage (Secondary)
+LV: Low voltage (Tertiary)
+
+Note: The above transformer (ICT) is envisaged for operation in parallel with the existing bank and hence
+matching of parameters is essential.
+
+Technical Specifications of On line DGA for Transformer Oil
+
+A) The measurement range:
+Hydrogen — 0 to 2000 ppm or wider, for dissolved Hydrogen in oil.
+Water — 0 to 100% RS or 100% RH, for dissolved water in oil.
+B) Interferences: +0.5% or less for Carbon Monoxide (CO), and less than 0.1% for all other gases.
+C) Repeatability:
+Hydrogen ~—- Better than 5 ppm or 5%, whichever is greater.
+Water — Better than 2 ppm or 2%, whichever is greater.
+D) Sensitivity:
+Hydrogen ~ - Better than 5 ppm in oil.
+Water — Better than 2 ppm in oil.
+E) Alarms:
+Hydrogen -2 Programmable Alarm levels, with corresponding
+NO/NC solid state relays, for (High / Very High)
+Water — 2 Programmable Alarm levels, with corresponding
+NO/NC solid state relays, for (High / Very High)
+F) Environment:
+Exterior enclosure and components shall be made of corrosion-proof material to IP 56 or better.
+Operating Ambient Temperature Range: 3.5° C to + 55° C or better.
+Operating Oil Temperature Range: 3.5° C to + 105° C or better
+Pressure Withstand, (Oil Phase): Vacuum to 40 psi
+G) Communications:
+RS-232 ports, and Analog 4—20 mA isolated outputs. Optional RS-485, wireless RS—232 and Ethernet
+configurations must be available.
+H) Power requirement:
+90-250Volts AC or DC.
+I) Systems which do not indicate the absolute values (and trend) of Hydrogen Content and Moisture
+(that is indicating/sensing only the composite values) are not acceptable.
+
+Factory Acceptance Tests
+1.2 A - Type Tests
+| Sr. No. | Type Tests                                                                                   | Reference Standard      |
+| ------- | -------------------------------------------------------------------------------------------- | ----------------------- |
+| 1       | Measurement of Winding Resistance                                                            | IS:2026 (Part-I)–1977   |
+| 2       | Measurement of Voltage Ratio & Check of Voltage Vector Relationship                          | IS:2026 (Part-I)–1977   |
+| 3       | Measurement of Impedance Voltage / Short Circuit Impedance (Principal Tapping) and Load Loss | IS:2026 (Part-I)–1977   |
+| 4       | Measurement of No Load Loss and Current                                                      | IS:2026 (Part-I)–1977   |
+| 5       | Measurement of Insulation Resistance                                                         | IS:2026 (Part-I)–1977   |
+| 6       | Dielectric Tests                                                                             | IS:2026 (Part-III)–1981 |
+| 7       | Temperature Rise                                                                             | IS:2026 (Part-II)–1977  |
+| 8       | Tests on No Load Tap Changers, Wherever Appropriate                                          | IS:2026 (Part-I)–1977   |
+
+OR
+
+The transformer will undergo a series of type tests as per the Indian Standard IS:2026 to ensure its performance and reliability.
+
+First, the **winding resistance** of the transformer will be measured in accordance with IS:2026 (Part-I)–1977. This will be followed by a **measurement of the voltage ratio and verification of the voltage vector relationship**, also as per IS:2026 (Part-I)–1977, to confirm proper voltage transformation and phase displacement.
+
+Next, the **impedance voltage or short-circuit impedance** will be measured at the principal tapping, along with the **load loss**, following the same IS:2026 (Part-I)–1977 standard. The **no-load loss and current** will also be measured as per IS:2026 (Part-I)–1977 to determine the transformer's efficiency under no-load conditions.
+
+The **insulation resistance** of the transformer will be checked in accordance with IS:2026 (Part-I)–1977 to ensure adequate insulation between windings and between winding and earth. **Dielectric tests** will then be carried out as per IS:2026 (Part-III)–1981 to verify the dielectric strength of the insulation system.
+
+A **temperature rise test** will be conducted following IS:2026 (Part-II)–1977 to ensure that the temperature of windings and oil remains within safe limits during operation. Finally, **tests on no-load tap changers** will be performed wherever applicable, in compliance with IS:2026 (Part-I)–1977, to verify their proper functioning.
+
+Overall, these tests confirm that the transformer meets the required performance, insulation, and safety standards before being put into service.
+
+1.2 B- Special Tests
+| Sr. No. | Special Tests                                                        | Reference Standard                                            |
+| ------- | -------------------------------------------------------------------- | ------------------------------------------------------------- |
+| 1       | Dielectric Tests                                                     | IS:2026 (Part–III)–1981                                       |
+| 2       | Measurement of Zero-sequence impedance of three phase transformers   | IS:2026 (Part–I)–1977                                         |
+| 3       | Short circuit Test                                                   | IS:2026 (Part–I)–1977                                         |
+| 4       | Measurement of Acoustic Noise level                                  | IS:2026 (Part–I)–1977                                         |
+| 5       | Measurement of the harmonics of the no load current                  | IS:2026 (Part–I)–1977                                         |
+| 6       | Measurement of the power taken by the fans and oil pumps             | IS:2026 (Part–II)–1977                                        |
+| 7       | Measurement of capacitance & dissipation factor (tan δ) of windings  | IEC 60076 (1) Cl. 10.1.3.(I) / IEEE C57.12.90.1999            |
+| 8       | Measurement of capacitance & dissipation factor (tan δ) of bushings  | IEC 60076 (1) Cl. 10.1.3.(I) / IEC 60137                      |
+| 9       | Vacuum deflection and tightness test on liquid immersed transformers | IS:2026 (Part–I)–1984                                         |
+| 10      | Pressure deflection test on liquid immersed transformer              | IS:2026 (Part–I)–1984                                         |
+| 11      | Sweep frequency response analysis (SFRA)                             | Euro–Doble committee / Transformer Diagnostic USBR, June–2003 |
+| 12      | Dissolved gas analysis before and after the temperature rise test    | IEC 60599–1999                                                |
+| 13      | Oil BDV test (before and after HV and temperature rise test)         | IS:1866–2000                                                  |
+| 14      | Measurement of mutual reactance                                      | —                                                             |
+| 15      | Harmonic analysis of no load current                                 | —                                                             |
+
+OR
+
+The transformers undergo dielectric tests as per IS:2026 (Part III)–1981. They are also subjected to measurement of zero-sequence impedance for three-phase transformers, following IS:2026 (Part I)–1977. To ensure mechanical and thermal strength, short circuit tests are performed in accordance with the same standard.
+
+Next, acoustic noise level measurements are taken, again as per IS:2026 (Part I)–1977, along with harmonic measurements of the no-load current to assess distortion levels. The power consumption of fans and oil pumps is also measured under IS:2026 (Part II)–1977 to ensure efficient cooling performance.
+
+Electrical characteristics such as capacitance and dissipation factor (tan δ) are measured for both windings and bushings. For windings, the test follows IEC 60076 (1) Clause 10.1.3(I) and IEEE C57.12.90–1999, while for bushings, it follows IEC 60076 (1) Clause 10.1.3(I) and IEC 60137.
+
+Further, vacuum deflection and tightness tests as well as pressure deflection tests are carried out on liquid-immersed transformers, in line with IS:2026 (Part I)–1984. To assess mechanical integrity and core-winding movement, Sweep Frequency Response Analysis (SFRA) is performed following guidelines from the Euro–Doble Committee and Transformer Diagnostic USBR, June 2003.
+
+After thermal testing, dissolved gas analysis is conducted to monitor any chemical changes in the insulating oil, in accordance with IEC 60599–1999. Similarly, oil BDV (Breakdown Voltage) tests are performed both before and after high-voltage and temperature rise tests, as per IS:1866–2000.
+
+Additionally, the transformer’s mutual reactance and harmonic characteristics of the no-load current are analyzed to ensure electrical stability and minimal distortion.
+
+1.2 C - Routine / Acceptance Tests
+(200MVA, 400/√3 / 220/√3 / 20kV, 1 Ø)
+| **Sr. No.** | **Routine Tests**                                                                              | **Reference Standard**       |
+| ----------- | ---------------------------------------------------------------------------------------------- | ---------------------------- |
+| 1           | Measurement of Voltage Ratio & check of voltage vector relationship                            | IS:2026 (Part-I)-1977        |
+| 2           | Measurement of Impedance voltage/short circuit impedance (principal taping) and load loss      | IS:2026 (Part-I)-1977        |
+| 3           | Measurement of no load loss and current                                                        | IS:2026 (Part-I)-1977        |
+| 4           | Measurement of Insulation Resistance                                                           | IS:2026 (Part-I)-1977        |
+| 5           | Dielectric Tests                                                                               | IS:2026 (Part-III)-1981      |
+| 6           | Tests on no load tap changers, wherever appropriate                                            | IS:2026 (Part-I)-1977        |
+| 7           | Switching impulse tests (Um > 170 kV)                                                          | IS:2026 (Part-III)-1981      |
+| 8           | Lightning impulse tests (Um > 72.5 kV)                                                         | IS:2026 (Part-III)-1981      |
+| 9           | Induced over voltage AC tests                                                                  | IS:2026 (Part-III)-1981      |
+| 10          | Partial discharge                                                                              | IS:2026 (Part-III)-1981      |
+| 11          | Partial discharge measurements in combination with the induced overvoltage test (Um > 72.5 kV) | IS:2026 (Part-III)-1981      |
+| 12          | Applied voltage test at power frequency                                                        | IS:2026 (Part-III)-1981      |
+| 13          | Lightning impulse voltage withstand test on HV, IV and Neutral                                 | IS:2026 (Part-III)-1981      |
+| 14          | Switching impulse voltage withstand test                                                       | IS:2026 (Part-III)-1981      |
+| 15          | Measurement of voltage ratio, polarity and vector group                                        | IS:2026 (Part-I)-1977        |
+| 16          | IR measurement at 10, 60 and 600 sec (before and after HV tests)                               | IS:2026 (Part-I)-1977        |
+| 17          | Measurement of winding resistance at all taps                                                  | IS:2026 (Part-I)-1977        |
+| 18          | Lightning impulse voltage withstand test on HV, IV and Neutral                                 | IS:2026 (Part-III)-1981      |
+| 19          | Measurement of capacitance & dissipation factor (tan δ) of windings                            | IEC 60076 (1) Cl. 10.1.3.(I) |
+| 20          | Measurement of capacitance & dissipation factor (tan δ) of bushings                            | IEC 60076 (1) Cl. 10.1.3.(I) |
+| 21          | Pressure Relief device test                                                                    | IS:2026 (Part-I)-1984        |
+| 22          | Power taken by fan and oil pumps recorded for ONAF and OFAF cooling arrangement                | IS:2026 (Part-I)-1977        |
+| 23          | No load loss and current measurement before & after high voltage test                          | IS:2026 (Part-I)-1977        |
+| 24          | Temperature rise test.                                                                              | IS:2026 (Part-II)-1977  |
+| 25          | Short circuit impedance test & load losses on normal & maximum tap & impedance voltages at all taps | IS:2026 (Part-I)-1977   |
+| 26          | Separate source power frequency voltage withstand test.                                             | IS:2026 (Part-III)-1981 |
+| 27          | Induced overvoltage withstand test with P.D. Measurements.                                          | IS:2026 (Part-III)-1981 |
+| 28          | Measurement of power taken by fan & oil pumps.                                                      | IS:2026 (Part-I)-1984   |
+| 29          | Test on OLTC (On load tap changer).                                                                 | IS:2026 (Part-I)-1984   |
+| 30          | Test on bushing CT for ratio & polarity.                                                            | IS:2075-1981            |
+| 31          | Jacking & dye penetration test.                                                                     | IS:2026 (Part-I)-1984   |
+| 32          | Oil leakage test on transformer tank.                                                               | IS:2026 (Part-I)-1984   |
+| 33          | Magnetic balance test for 3 phase unit.                                                             | IS:2026 (Part-I)-1977   |
+
+OR
+
+The list of **routine tests for transformers** includes several important checks carried out as per Indian Standards (IS). These tests ensure that the transformer performs safely, efficiently, and reliably under various operating conditions.
+
+The testing process begins with the **temperature rise test** (IS:2026 Part-II, 1977), which measures how much the transformer’s temperature increases under rated load conditions to confirm its thermal performance. Following this, a **short circuit impedance test** and **load loss test** (IS:2026 Part-I, 1977) are performed on both normal and maximum taps to determine the impedance voltage and assess losses occurring during load operation.
+
+Electrical strength is then verified through two key tests — the **separate source power frequency voltage withstand test** (IS:2026 Part-III, 1981) and the **induced overvoltage withstand test with partial discharge (P.D.) measurements** (IS:2026 Part-III, 1981). These tests confirm that the insulation system can handle overvoltages and power frequency stresses.
+
+Mechanical and auxiliary components are also tested. The **measurement of power consumed by fans and oil pumps** (IS:2026 Part-I, 1984) ensures efficient auxiliary operation, while the **test on the On Load Tap Changer (OLTC)** (IS:2026 Part-I, 1984) checks its functionality under load conditions. For transformers equipped with current transformers (CTs), a **test on bushing CTs for ratio and polarity** (IS:2075-1981) is conducted to verify accuracy.
+
+Further, structural integrity is assessed using the **jacking and dye penetration test** (IS:2026 Part-I, 1984), which identifies potential weaknesses in welds or joints. To confirm sealing effectiveness, an **oil leakage test on the transformer tank** (IS:2026 Part-I, 1984) is carried out. Finally, a **magnetic balance test for three-phase units** (IS:2026 Part-I, 1977) ensures the magnetic circuit symmetry and detects any inter-turn faults or imbalance in the core.
+
+Together, these tests — covering thermal, electrical, mechanical, and functional aspects — ensure that transformers comply with Indian Standards and are fit for reliable service in the field.
+
+1.2 D- Additional Test
+Here’s the table you uploaded, formatted clearly in text form:
+
+| **Sr. No.** | **Additional Tests** | **Reference Standard** |
+| ----------- | -------------------- | ---------------------- |
+| 1           | Oil Leakage Test     | IS:2026 (Part-I)-1984  |
+| 2           | Vacuum Test          | IS:2026 (Part-I)-1984  |
+| 3           | Pressure Test        | IS:2026 (Part-I)-1984  |
+
+OR
+
+There are three additional tests specified for transformers as per the IS:2026 (Part-I)-1984 standard.
+
+Oil Leakage Test – This test ensures that the transformer is completely sealed and that there is no leakage of insulating oil from any part of the tank or fittings.
+Vacuum Test – This test checks the mechanical strength and tightness of the transformer tank and its components under vacuum conditions, ensuring that no deformation or leakage occurs.
+Pressure Test – This test verifies the tank’s ability to withstand internal pressure without any leakage or permanent deformation, confirming the structural integrity of the transformer.
+
+These tests help confirm that the transformer is mechanically robust and capable of operating safely under various pressure and vacuum conditions.
+
+1.3. Pre commissioning Tests (Field tests)
+Equipments/Kits required for testing
+A multimeter is used to measure voltage, current, and similar electrical quantities. The tong tester specifically measures current. The IR tester checks insulation resistance and provides information about insulation quality by indicating contamination due to dirt or moisture, stress, or degradation.
+
+The winding resistance kit measures DC resistance in windings, helping to identify issues such as broken sub-conductors, loose joints, or faulty tap changer connections. High resistance readings usually point to overheating or gas formation within the transformer.
+
+The C and tan delta kit measures capacitance and dissipation factor (tan delta) to assess insulation degradation, contamination, or moisture levels in the winding or bushings. The excitation or magnetization current test kit helps locate faults in the magnetic core structure, such as laminated shorting or insulation breakdown between turns.
+
+A potential transformer 2kV kit measures the knee point voltage, while an analog ammeter is used to check the continuity of the On Load Tap Changer (OLTC) or polarity of the Turret Current Transformer (CT). The automated TTR kit (Transformer Turn Ratio) measures the turn ratio and identifies incorrect connections in the tap changer.
+
+The transformer test board is used for overall testing of transformers. The oil BDV kit (Breakdown Voltage) or DGA checks the breakdown voltage of transformer oil and helps detect early signs of faults or insulation deterioration.
+
+A sweep frequency response analyzer (SFRA) detects winding movements, distortions, or changes in clamping pressure by measuring impedance across a wide range of frequencies. Lastly, the dielectric frequency response analyzer kit (DFR) is used to detect moisture content and evaluate the ageing of insulation materials.
+
+Together, these instruments ensure that transformers are properly tested for performance, safety, and reliability.
+
+Fig. No. 1.3 1 - Typical diagram of 3ph Supply Board
+
+Objective:
+1. To check that all connections to bushing, tap -changers etc. have been made correctly.
+2. To check the voltage ratio for each tapping between pairs of winding
+
+The Open circuit test, which is performed at site on 440 volts AC, confirms the voltage ratio of
+transformer at various tap position by comparing the measured ratio with the theoretically calculated
+name plate ratio.
+
+Instrument Required:
+
+1. Ratio Meter / volt meter
+2.  440V, 3 phase variable source
+
+Precautions: The voltage should be applied only in the High voltage winding in order to avoid unsafe voltage.
+
+Test Procedure: (Using 440V, 3 phase variable source)
+1. Ensure the isolation of Transformer from High Voltage & Low voltage side with physical inspection of open condition of the concerned isolators/Disconnector. In case tertiary is also connected, ensure the isolation of the same prior to commencement of testing.
+2. Keep the tap position in the lowest position and IV and LV terminals open.
+3. Apply 3 phase 415 V supply on HV terminals.
+4. Measure the voltages applied on each phase (Phase-Phase) on HV and IV terminals simultaneously.
+5. Repeat Steps 2 and 3 for each of the tap position separately.
+6. Repeat the steps 1 to 4 after interchanging the voltmeters of HV and IV windings and then average the readings for final calculation of ratio.
+
+Fig. No. 1.3 Al - Connection diagram of Transformer
+
+Test Procedure: (Using Ratio Meter)
+1. Direct ratio measurement between HV/ LV winding by ratio meter
+2. Take ratios for all taps & for all phases
+3. Record the observation in the test result format.
+
+Fig. No. 1.3 A2 - Ratio Meter Connection Diagram
+
+Interpretation of Results:
+
+1. The turn ratio tolerance should be within 0.5 % of the nameplate specifications. For three phases Y
+connected winding this tolerance applies to phase to neutral voltage. If the phase-to-neutral voltage is
+not explicitly indicated in the nameplate, then the rated phase-to-neutral voltage should be calculated
+by dividing the phase- to-phase voltage by 1.732.
+
+2. If there are shorted winding turns, the measured ratio will be affected. Out-of -tolerance ratio
+measurements may be symptomatic of shorted turns, especially if there is an associated high
+excitation current. Out-of-tolerance readings should be compared with prior tests because in some
+instances, the design turns ratio may vary from the nameplate voltage ratio on some taps because
+of the need to utilize an incremental number of winding tums to make up the taps while nameplate
+voltage increments may not exactly correspond. This error may combine with measurement error to
+give a misleading out-of-tolerance reading.
+
+3. Ratio measurements must be made on all taps to confirm the proper alignment and operation of the tap
+changers. It should be noted that, on transformers with OLTC that operate on positions bridging two
+tap contacts (Check the nameplate chart for tap connections), there will be a circulating current in the
+tap section being bridged. ‘This circulating current is limited in. some manner, usually by a reactor or
+resistance device. The losses due to this circulating current will cause an increase in exciting current
+and some voltage regulation, it is therefore important to have prior data with the measurement system
+employed to properly analyze these transformers.
+
+4. Open turns in the excited winding will be indicated very low exciting current and no output voltage.
+Open turns in the output winding will be indicated by normal levels of exciting current, but no or very
+low levels of unstable output voltage.
+
+5. The turn ratio test also detects high-resistance connections in the lead circuitry or high contact
+resistance in tap changers by higher excitation current and a difficulty in balancing the bridge.

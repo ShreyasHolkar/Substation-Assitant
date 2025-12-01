@@ -1,0 +1,258 @@
+Section 5 - Lighting Arrester:
+
+5.1 Principle information
+
+5.1 A - Principle of Operation
+
+A lightning arrester is a device used on electrical power systems and telecommunications systems to protect the insulation and conductors of the system from the damaging effects of lightning. The typical lightning arrester has a high-voltage terminal and a ground terminal. When a lightning surge (or switching surge, which is very similar) travels along the power line to the arrester, the current from the surge is diverted through the arrestor, in most cases to earth.
+
+A lightning arrester may be a spark gap or may have a block of a semiconducting material such as silicon carbide or zinc oxide.
+
+The main task of an arrester is to protect equipment from the effects of overvoltages. During normal operation, an arrester should have no negative effect on the power system. Moreover, the arrester must be able to withstand typical surges without incurring any damage.
+
+Nonlinear resistors fulfill these requirements thanks to the following properties:
+1. Low resistance during surges, so that overvoltages are limited
+2. High resistance during normal operation to avoid negative effects on the power system
+3. Sufficient energy absorption capability for stable operation
+
+With this kind of nonlinear resistor, there is only a small flow of current when continuous operating voltage is being applied. When there are surges, however, excess energy can quickly be removed from the power system by a high discharge current.
+
+5.1 C- Definitions
+
+1. Rated Voltage (kV): It is designated by the maximum permissible value of power frequency voltage which it can support across its line and earth terminal while still carrying effectively and without the automatic extinction of the follow up current. The voltage rating of the arrestors should be greater than the maximum sound phase to ground voltage.The lower the arrester voltage rating, the lower the discharge voltage, and the better the protection of the insulation system. The lower rated arresters are also more economical. The challenge of selecting and arrester voltage rating is primarily one of determining the maximum sustained line-to-ground voltage that can occur at a given system location and then choosing the closest rating that is not exceeded by it. This maximum sustained voltage to ground is usually considered to be the maximum voltage on the unfaulted phases during a single line-to-ground fault. Hence, the appropriate arrester ratings are dependent upon the manner of system grounding.
+
+2. Maximum Continuous operating voltage (kVrms):When arresters are connected to the power system they continually monitor the system operating voltage. For each arrester rating, there is a limit to the magnitude of voltage that may be continuously applied to the arrester. This is referred to as the Maximum Continuous Operating Voltage (MCOV).
+
+3. Nominal Discharge Current (KAp):It is the surge current which flows through the LA after the spark over, expressed in crest value (peak value) for a specified wave shape.
+
+4. Power frequency spark over voltage: It is the RMS value of the power frequency voltage applied. between the line and earth terminals of the arrestor and earth which causes spark over of the series gap. As per IS 3070, the recommended spark over voltage is 1.5 times the rated voltage.
+
+5. Single impulse energy capability: It is the maximum permissible amount of energy, expressed in kJ, which the arrester is able to absorb in one single impulse with a specific duration. When expressed kJ/kV, it is called specific single impulse energy capability.
+
+6. Temporaryovervoltages (TOV), as differentiated from surge overvoltages, are oscillatory overvoltages of relatively long duration and which are undamped or only weakly damped. TOV
+frequencies range from a few H z to some hundreds of H z and durations from some milliseconds to many hours (depending on fault -clearance time, for example). The most common form of TOV
+occurs on the healthy phases of a system during an earth-fault involving one or two phases. Other sources of TOV are ferro-resonance, load-rejection etc.
+
+7. Impulse (of current or voltage) is a unidirectional wave which rises rapidly to a maximum and falls, a little less rapidly, to zero. Its waveshape is expressed by two numbers (T1/T2). It refers to the virtual front-time and T2 to the virtual time to half-value of the tail; both expressed in microseconds. Insulation Housing withstand voltages
+
+8. Minimum creepage Distance (mm): is the shortest distance in air between two conductive parts. Clearance shall be dimensioned to withstand the required impulse withstand voltage,
+
+9. Residual voltages: is the voltage that appears between the terminals of an arrester during passage of discharge current through it. It depends on the magnitude as well as the waveshape of the discharge current and is expressed as a peak value. For current amplitudes and waveshapes which differ from the nominal discharge current, It is usually expressed in per cent of the residual voltage for the nominal current. Maximum switching surge (30/60 microsecond wave) protective level (kVp)
+
+10. Rated Frequency (Hz): The frequency band at which the equipment is designed to work
+
+5.1 E- Types of Surge Diverter
+Types of S.D (Lightning Arresters) for outdoor application
+1. Rod arrester.
+2. Metal Oxide arrester.
+3. Horn gap arrester.
+4. Multi gap arrester.
+5. Expulsion type lightning arrester.
+6. Valve type lightning arrester.
+7. Zine oxide
+
+5.1 F- Technical specifications used in MSETCL
+1. General System-Wide Rules
+- Installation (All Systems): The required installation location is Outdoor.
+- Class (All Systems): The required class is Station Class.
+- Construction Type (10KA Rated): The type of construction for a 10KA rated Arrester is Single Column, Single Phase.
+- Ratio (All Systems): The ratio of switching impulse residual voltage to the rated voltage of the arrester is 2.
+- Corona Extinction Voltage (All Systems): The Corona Extinction voltage is the Rated voltage of the Arrester.
+- Max Partial Discharge (All Systems): The Maximum Partial Discharge, when energized at 1.05 times MCOV, must not exceed 50 Pico-coulombs.
+- Nominal Discharge Current: 20 kA rms for 765kV systems. 10 kA rms for all other systems.
+
+2. Voltage-Specific Rules
+Rule Block 1: 765kV System
+- System Voltage: 765kV
+- M.C.O.V.: 490 kV rms
+- Type of mounting: Pedestal
+- Connection: P-E (Phase-to-Earth)
+- Minimum Energy Handling Capability: 13 kJ/kV
+- Compression Type Palm Terminal Connector: Twin Morculla
+- Sub conductor spacing (if bundled): 450 mm
+- Take Off: Vertical
+- Insulating base and discharge counter: Yes, required.
+- Minimum Creepage distance of arrester housing: 10500 mm
+- Minimum prospective symmetrical fault current for pressure relief test: 40 kA rms
+
+Rule Block 2: 400kV System
+- System Voltage: 400kV
+- Voltage Rating of Surge Arrestor: 390 kV rms
+- M.C.O.V.: 303 kV rms
+- Type of mounting: Pedestal
+- Connection: P-E (Phase-to-Earth)
+-Long duration discharge class: 3
+- Minimum Energy Handling Capability: 8 kJ/kV
+- Compression Type Palm Terminal Connector: Single, suitable for ACSR Zebra / Panther conductor size.
+- Sub conductor spacing (if bundled): 330 mm
+- Take Off: Vertical
+- Insulating base and discharge counter: Yes, required.
+- Minimum Creepage distance of arrester housing: 10500 mm
+- Minimum prospective symmetrical fault current for pressure relief test: 50 kA rms
+
+Rule Block 3: 220kV System
+- System Voltage: 220kV
+- Voltage Rating of Surge Arrestor: 198 kV rms
+- M.C.O.V.: 168 kV rms
+- Type of mounting: Pedestal
+- Connection: P-E (Phase-to-Earth)
+- Long duration discharge class: 3
+- Minimum Energy Handling Capability: 8 kJ/kV
+- Compression Type Palm Terminal Connector: Twin/Single Zebra/Panther, suitable for conductor size 225.
+- Insulating base and discharge counter: Yes, required.
+- Minimum Creepage distance of arrester housing: 10500 mm
+- Minimum prospective symmetrical fault current for pressure relief test: 50 kA rms
+
+Rule Block 4: 132kV / 110kV System
+- System Voltage: 132kV / 110kV
+- Voltage Rating of Surge Arrestor: 120 / 96 kV rms
+- M.C.O.V.: 102 / 81 kV rms
+- Type of mounting: Pedestal
+- Connection: P-E (Phase-to-Earth)
+- Long duration discharge class: 3
+- Minimum Energy Handling Capability: 8 kJ/kV
+- Compression Type Palm Terminal Connector: Twin/Single Zebra/Panther, suitable for conductor size 140.
+- Insulating base and discharge counter: Yes, required.
+- Minimum prospective symmetrical fault current for pressure relief test: 40 kA rms
+
+Rule Block 5: 33kV System
+- System Voltage: 33kV
+- Voltage Rating of Surge Arrestor: 30 kV rms
+- M.C.O.V.: 25 kV rms
+- Type of mounting: Pedestal / Gantry Mounted
+- Connection: P-P & P-E (Phase-to-Phase & Phase-to-Earth)
+- Long duration discharge class: 2
+- Minimum Energy Handling Capability: 2 kJ/kV
+- Compression Type Palm Terminal Connector: Single, suitable for conductor size 140.
+- Insulating base and discharge counter: No, not required.
+
+Rule Block 6: 66kV System
+- System Voltage: 66kV
+- Voltage Rating of Surge Arrestor: 54 / 39 kV rms
+- M.C.O.V.: 43 / 30 kV rms
+- Type of mounting: Pedestal
+- Connection: P-P & P-E (Phase-to-Phase & Phase-to-Earth)
+- Long duration discharge class: 3
+- Minimum Energy Handling Capability: 8 kJ/kV
+- Compression Type Palm Terminal Connector: Moose/Morculla
+- Insulating base and discharge counter: Yes (Only for 39 kV).
+
+Rule Block 7: 22kV System
+- System Voltage: 22kV
+- Voltage Rating of Surge Arrestor: 18 kV rms
+- M.C.O.V.: 15 kV rms
+- Type of mounting: Pedestal / Gantry Mounted
+- Connection: P-E (Phase-to-Earth)
+- Long duration discharge class: 2
+- Minimum Energy Handling Capability: 2 kJ/kV
+- Compression Type Palm Terminal Connector: Twin/Single Zebra
+- Insulating base and discharge counter: No, not required.
+- Minimum Creepage distance of arrester housing: 25 mm/kV
+
+5.2 Factory Acceptance Tests
+
+5.2 A - Type Tests
+1. Steep Current Impulse Residual Voltage test
+2. Lightning impulse Residual voltage test
+3. Switching impulse Residual voltage test
+4. Long duration current impulse withstand test
+5. Operating duty test - High Current Impulse operating duty test - Switching Surge Operating Duty test
+6. Power Frequency (P.F.). voltage v/s time characteristic
+7. Reference voltage test
+8. Accelerated ageing test Tests on Arrester Housing
+9. Impulse voltage withstand test on insulator
+10. Power Frequency (P-F.) (Dry) voltage withstand test on insulator
+11. Power Frequency (P-F.) (Wet) voltage withstand test on insulator
+12. Bending test on assembly Tests on Arrester
+13. Artificial pollution test
+14. Seismic test
+15. High current pressure relief test (High current short circuit test)
+16. Low current pressure relief test General
+17. STC on Terminal connector (40 kA for 3 sec)
+18. Degree of Protection test on counter/surge monitor
+19. Uniformity of Zinc coating
+
+5.2 B — Acceptance Tests
+1. Power frequency voltage withstand test
+2. Lightning Impulse residual voltage test on complete arrester / unit of arrester
+3. Reference voltage test
+4. Seal Leakage check test
+5. Partial discharge test
+6. Visual / Dimensional check
+7. Special thermal stability test
+8. Galvanization test on metal parts
+9. Functional (operational) tests on surge monitor/counter at nominal discharge currents
+	(a) 100 Amps with 8/20 microsecond wave shape.
+	(b) 10 KA with 8/20 microsecond wave shape.
+10. Special Seal leakage test for a duration of 24 hrs, to check the water penetration, on any one randomly
+selected sample from every 50 (Fifty) or below nos. of LA offered for inspection, shall be carried out
+and report shall be submitted.
+
+5.2 C - Routine/Acceptance Tests
+1. C & Tan-d measurement
+2. Thermo vision scanning test (Applicable for Gapless type S.A. only)
+3. Leakage Current Measurement
+
+5.3. Pre-commissioning Tests (Field Tests)
+5.3 A- Insulation Resistance Measurement
+(Using 5/ 10 kVInsulation Tester)
+Objective:
+This test helps to find out any moisture entry through sealing inside the arresters. (Short Circuiting the ZnO Blocks)
+Test procedure:
+1. This measurement is to be first carried out on individual stacks and then on complete arrester.
+2. Keeping a stack with low IR value will stress the other stack also and failure is more prone on the other stack also.
+3. Corrective Action — Lightening Arrester to be replaced immediately.
+
+5.3 B - Surge Counter Test
+Objective: This test is done to check the healthiness of Lightening Arrester counter
+Procedure: Continuity of the counter should be checked for confirming its healthiness. It can be tested by using continuity tester checking continuity between two terminals.
+Note: An easy way to check the healthiness of surge counter is to compare the counter’s indicator during Lightening Arrester energized condition and de energized condition.
+
+5.3 C - Measurement of Third Harmonic Resistive Current (THRC) after Commissioning of Lightening Arrester.
+Test Procedure:
+1. Make the connection as per diagram.
+2. The kit should be properly earthed as per the recommendations of the kit suppliers.
+3. Clamp on type CT should be placed above the S.A. monitor to pick up total leakage current.
+4. Carryout the measurement as per standard procedure supplied by the test kit supplier.
+5. Note down the system voltage and ambient temperature at time of THRC measurement.
+6. Avoid measurement during monsoon.
+7. Measurement should be carried out at room temperature from 30°C to 50°C and RH> 50%.
+The value of THRC depends on —Type & make of S.A. Temperature & voltage correction factors.
+
+Interpretation of test results:
+ZnO Surge Arrester continuously conducts a small leakage current (Fig. 13). The resistiveComponent of this leakage current may increase with time due to different stresses causingAgeing and finally cause arrester failure. If Harmonics are present in the system voltage, it affects the value of measured thirdHarmonic current. Compensating device provided to be used to nullify the effect. The value of Third Harmonic Resistive current shall be less than 30 pA.
+
+5.3 D -Thermovision Scanning of Lightening Arrester in Service
+
+C & Tan-d measurement and thermo vision scanning test to be conducted.
+(Applicable for Gapless type S.A. only)
+
+Objective: Thermo-vision scanning helps in identifying defects in EHV switchyard. As it requires no shut down of switchyard equipment, it can be widely used on condition monitoring. Any loose joint, improper isolator contacts and current transfer parts could be identified using thermovision scanning. This may not be true always but if there is defect and more current is passing through the arrester, then the temperature inside arrester will increase and could be detected by thermo-vision scanning.
+
+Test Procedure:
+1. It helps in identifying defects in surge arresters.
+2. L.A. is defective and more current is passing through the arrester, then the temperature inside arrester will increase and this can be detected by thermo vision scanning.
+3. This test is carried out during maximum voltage condition of the switchyard unlike thermo vision scanning of the other current carrying components during maximum current flow condition.
+4. This test is to be followed by IR measurement / C & Tan-d measurement shall indicate healthiness of S.A.
+
+Lightning Arrester (LA) Test Frequencies
+
+Test Frequency for IR Values: This test is performed prior to new commissioning and during any SOS (Situation of Outage/Shutdown). Remark: During commissioning, stack-wise IR values are to be noted.
+Test Frequency for Leakage Current Measurement: This test is performed half-yearly (once before and once after the monsoon). Remark: This is carried out by the O&M (Operations & Maintenance) team.
+
+Lightning Arrester (LA) Test Result Analysis (Acceptable Limits)
+
+Acceptable Limit for IR Values: The permissible limit is 1000 M Ohm (minimum). Remark: This is tested by a 5kV/10kV Megger.
+Acceptable Limit for Leakage Measurement (New LA): The permissible limit is up to 30 microamps (microamps). This is considered NORMAL.
+Acceptable Limit for Leakage Measurement (In-Service LA):
+Up to 150 microamps: This is considered NORMAL.
+150 - 350 microamps: This is a warning. The required action is to take stack-wise IR values and replace the faulty stack of the LA.
+Beyond 350 microamps: This is critical. The required action is to replace the complete LA.
+
+Standards for Lightning Arrester
+IEC-99-4: International standard for metal oxide surge arresters without gap of A.C. system.
+IS-3070 (Part-III): Specification for lightning arresters for alternate current systems Part-III.
+IS-4759: Standard for hot dip zinc-coating on structural steel and other allied products.
+IS-2633: Method for testing uniformity of coating on zinc coated particles.
+IS-5621: Specification for large hollow porcelain for use in electrical installation.
+IS-2147: Degree of protection provided by enclosures for low voltage switch gear and control.

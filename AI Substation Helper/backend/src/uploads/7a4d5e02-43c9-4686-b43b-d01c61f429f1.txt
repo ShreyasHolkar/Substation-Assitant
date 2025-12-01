@@ -1,0 +1,679 @@
+Section 3 -  Current Transformer:
+
+3.1 - Principle Information
+
+3.1 A - Principle of Operation
+A Current Transformer (C.T.) is a type of “instrument transformer” that is designed to reduce high voltage currents to a much lower value and provide a convenient way of safely monitoring the actual electrical current flowing in an AC transmission system using a standard ammeter. Current transformers (CTs) are used to convert high level currents to a smaller more reasonable level or “step-down” current levels from thousands of amperes down to a standard output of a known ratio to either 5 Amps or 1 Amp for normal operation for use as inputs to protection relays and metering equipment. Within electrical systems, current transformers are essential to ensure the correct functioning and control of equipment and for providing operational data and information.
+A current transformer is defined as “as an instrument transformer in which the secondary current is substantially proportional to the primary current (under normal conditions of operation) and differs in phase from it by an angle which is approximately zero for an appropriate direction of the connections.”
+
+3.1B - Current Transformer Name Plate
+
+IS Standard:- 1S2705/1992
+System Voltage:- 132kV
+Insulation Level:-275kV/650kV
+Weight of oil:-150 Liters.
+Rated Primary Current:- 800-400-200 A
+Rated Secondary Current:- 1A
+Short Time Current: - 40 kA for 1 sec.
+
+Current Transformer (CT) Core Specifications
+Rule Block 1: CT Cores I & II (PS Class)
+1. Accuracy Class: PS (Protection Special)
+2. Excitation Current at Vk: 100mA
+3. Parameters for Tapping 1S1-1S2 (Core I) / 2S1-2S2 (Core II):
+   a) Ratio: 200/1
+   b) Knee Point Voltage (Vk): 30(Rct+36)
+   c) Rct (max) @ 75 oC: 8 Ohms
+4. Parameters for Tapping 1S1-1S3 (Core I) / 2S1-2S3 (Core II):
+   a) Ratio: 400/1
+   b) Knee Point Voltage (Vk): 30(Rct+36)
+   c) Rct (max) @ 75 oC: 16 Ohms
+5. Parameters for Tapping 1S1-1S4 (Core I) / 2S1-2S4 (Core II):
+   a) Ratio: 800/1
+   b) Knee Point Voltage (Vk): 30(Rct+36)
+   c) Rct (max) @ 75 oC: 32 Ohms
+
+Rule Block 2: CT Core III (Metering Class)
+1. Accuracy Class: 0.2
+2. Safety Factor: ISF (Instrument Security Factor) < 5
+3. Parameters for Tapping 3S1-3S2:
+   a) Ratio: 200/1
+   b) Burden: 20VA
+4. Parameters for Tapping 3S1-3S3:
+   a) Ratio: 400/1
+   b) Burden: 20VA
+5. Parameters for Tapping 3S1-3S4:
+   a) Ratio: 800/1
+   b) Burden: 20VA
+
+Rule Block 3: CT Cores IV & V (PS Class)
+1. Accuracy Class: PS (Protection Special)
+2. Excitation Current at Vk: 100mA
+3. Parameters for Tapping 4S1-4S2 (Core IV) / 5S1-5S2 (Core V):
+   a) Ratio: 200/1
+   b) Knee Point Voltage (Vk): 40(Rct+7)
+   c) Rct (max) @ 75 oC: 6 Ohms
+4. Parameters for Tapping 4S1-4S3 (Core IV) / 5S1-5S3 (Core V):
+   a) Ratio: 400/1
+   b) Knee Point Voltage (Vk): 40(Rct+7)
+   c) Rct (max) @ 75 oC: 12 Ohms
+5. Parameters for Tapping 4S1-4S4 (Core IV) / 5S1-5S4 (Core V):
+   a) Ratio: 800/1
+   b) Knee Point Voltage (Vk): 40(Rct+7)
+   c) Rct (max) @ 75 oC: 24 Ohms
+
+3.1 C - Definitions
+Rated primary current: The value of primary current which appears in the designation of the transformer and on which the performance of the current transformer is based.
+Rated secondary current: The current in the secondary circuit and on which the performance of the CT is based. Typical values of secondary current are 1 A or 5 A. According IEC the secondary current can be 0.5, 1, 2 or 5A.
+
+Rated burden: The secondary load of a current transformer is termed the “burden” to distinguish it from the primary load. The apparent power of the secondary circuit in Volt-amperes expressed at the rated secondary current and at a specific power factor (0.8 for almost all standards).
+
+Accuracy Class
+Accuracy for measuring current transformers is achieved by allocating an accuracy class to the CT. For each class the standards define a maximum allowable current and phase displacement error for different load conditions.
+
+Protection current transformers are defined as either 5P or 10P. For each of these the current error, phase displacement error and accuracy limit factor are defined. Class ‘P’ current transformers are generally used for over-current protection applications. For more demanding applications, additional specification is required. In this instance the maximum useful EMF is often used - specified as the ‘knee-point’ of the excitation curve (point at which a further 10% rise in EMF, requires a 50% increase in excitation current)
+
+In the case of metering CT s, accuracy class is typically, 0.2, 0.5, 1 or 3. This means that the errors have to be within the limits specified in the IS standards for that particular accuracy class. The metering CT has to be accurate from 5% to 120% of the rated primary current, at 25% and 100% of the rated burden at the specified power factor. In the case of protection CT s, the CT s should pass both the ratio and phase errors at the specified accuracy class, usually 5P or 10P, as well as composite error at the accuracy limit factor of the
+CT.
+
+In balance systems of protection, CT s with a high degree of similarity in their characteristics are required. These requirements are met by Class PS (X) CT s. Their performance is defined in terms of a knee-point voltage (KPV), the magnetizing current (Imag) at the knee point voltage or 1/2 or 1/4 the knee-point voltage, and the resistance of the CT secondary winding corrected to 75°C. Accuracy is defined in terms of the turns ratio.
+
+Composite error: The RMS value of the difference between the instantaneous primary current and the instantaneous secondary current multiplied by the turns ratio, under steady state conditions.
+
+Accuracy limit factor: The value of primary current up to which the CT complies with composite error requirements. This is typically 5, 10 or 15, which means that the composite error of the CT has to be within specified limits at 5, 10 or 15 times the rated primary current.
+
+Short time rating: The value of primary current (in kA) that the CT should be able to withstand both thermally and dynamically without damage to the windings, with the secondary circuit being short-circuited. The time specified is usually 1 or 3 seconds.
+
+OR Rated ‘Short Time Current’ rating of a C.T. is R.M.S. value of A.C. component of (fault) current which the C.T. can carry for a given period of time (1 sec or 3 sec) without damage on account of a) thermal stresses b) electro-dynamic stresses.
+
+Instrument security factor (factor of security): This typically takes a value of less than 5 or less than 10 though it could be much higher if the ratio is very low. If the factor of security of the CT is 5, it means that the composite error of the metering CT at 5 times the rated primary current is equal to or greater than 10%. This means that heavy currents on the primary are not passed on to the secondary circuit and instruments are therefore protected. In the case of double ratio CT’s, FS is applicable for the lowest ratio only.
+
+Knee point voltage: That point on the magnetizing curve where an increase of 10% in the flux density (voltage) causes an increase of 50% in the magnetizing force (current).
+
+3.1D - Constructional Information
+
+3.1 E - Types of Current Transformers
+1. On the basis of Construction
+Current Transformers are classified as Dead Tank Type and Live Tank Type CTs based on their construction. The classification of CT i.e. whether Dead Tank or Live Tank comes from whether the Core and Secondary Winding of CT is located in Dead Tank or Live Tank of CT
+	a. Live Tank CT — The Core and Secondary Winding is housed in the TOP Tank which is at Live Potential i.e. high voltage hence the name Live Tank CT. The primary winding remains in 	the top tank.
+	b. Dead Tank CT -The Core and Secondary Winding is housed in the bottom tank which is at zero potential hence the name Dead Tank CT. The primary winding runs down up to the bottom 	tank and is heavily insulated. The bottom tank is externally earthed.
+
+2. On the basis of Use
+a. Protection CT — It will have to carry the fault currents which are10 times the normal full load current that’s why it is designed at much below the saturation point (knee) in order to avoid saturation. These CTs have to protect against fault hence these CTs are not supposed to saturate during fault current and they should transform secondary current exactly replica of fault current. For example class5P20 means 5 = %error, P = protection class,20 means =20 times of rated current means when 20 times of rated current is flowing through CT the error in sec. current may be +/-5%.
+It provides analogue signals to protective relays to enable correct operation under steady state and transient conditions.
+b. Measuring CTs —It will have to carry only full load current that’s why it is designed near to knee point. As per accuracy concern the metering CT should be more accurate under normal operating condition.....i.e. under normal operating condition the protection CT accuracy not important. It will function up to full load current only then it will be saturated. It will not follow the CTR Above the full load current. Take the example of a train, if bogies are connected to engine it will follow the speed of engine but if coupling is broken bogies will not follow the engine
+It provides analogue signals to meters and instruments
+
+Never connect metering CT for protection purpose as it will saturate during fault and will not provide any
+protection at all.
+
+3. On the basis of Its application
+a. Indoor CTs: Current transformers designed for mounting inside metal cubicles are knows as indoor CTs. They can be of Tape insulated and Cast Resin (Epoxy, Polyurethene or polycrete) type. 
+In terms of constructional aspects, these can be further classified into (i) Bar type, (ii) Slot/Window/Ring Type and (iii) Wound type.
+b. Outdoor CTs: These CTs are designed for outdoor application. They use transformer oil or any other suitable liquid for insulation and cooling. Oil filled CTs are further classified as (i) Live tank CTs and (ii) Dead tank CTs.
+
+3.1 F- Technical Specifications used in MSETCL (Live tank & Dead tank )
+Standard Ratio CTs available in MSETCL
+
+General Specifications (Applicable to most systems)
+1. Frequency: 50 Hz
+2. Ratio selection: Located on the secondary side.
+3. Rated continuous thermal current: 120% of the rated secondary current.
+4. Temperature Rise: As per IS 2705 Part I to IV IEC 60044- I & II.
+5. Instrument security factor (ISF): Less than or equal to 5.
+6. One minute power frequency withstand Voltage (rms) for secondary: 3 kV (for all listed voltage levels).
+
+A. 400kV System CT Specifications (also applies to 765kV/400kV)
+   1. Nominal System Voltage: 400kV
+   2. Highest System Voltage: 420 kV
+   3. Mounting: Pedestal
+   4. Rated short time withstand current: 50 kA for 1 Second
+   5. Standard Ratios:
+      a) Type I: 2000-1000-500/1A, 5C
+      b) Type II: 3000-1500-750/1A, 5C
+   6. Core Purpose (Type 1 & 2):
+      a) Core 1: Main Protection (Class: PS)
+      b) Core 2: Main/Backup Protection (Class: PS)
+      c) Core 3: Metering (Class: 0.2S)
+      d) Core 4: Bus Bar Protection (Class: PS)
+      e) Core 5: Bus Bar Protection (Class: PS)
+   7. Rated dynamic withstand current: 125 kA (peak)
+   8. Basic Insulation: 1425 kVp (kV peak)
+   9. Switching Impulse withstand voltage: 1050 kVp (kV peak)
+   10. One minute power frequency withstand Voltage (rms) for primary: 630 kV
+   11. Minimum creepage distance of insulator housing: 10500 mm
+   12. Mounting Details: As per approved structural drawing.
+   13. Core Class of accuracy: For Type 1 & 2, Cores 1,2,4,5 are PS Class; Core 3 is 0.2S Class.
+   14. Core Burden: For Type 1 & 2, Core 3 is 20 VA.
+   15. Core Knee point voltage (Vk) & Excitation current (Ie):
+       a) Type-1 (2000/1A ratio): For Cores 1,2,4,5: Vk >= 2000V, Ie @ Vk/2 <= 30mA (milliamps).
+       b) Type-1 (1000/1A ratio): For Cores 1,2,4,5: Vk >= 2000V, Ie @ Vk/2 <= 40mA (milliamps).
+       c) Type-1 (500/1A ratio): For Cores 1,2,4,5: Ie @ Vk/2 <= 60mA (milliamps).
+       d) Type-2 (3000/1A ratio): For Cores 1,2,4,5: Vk >= 3000V, Ie @ Vk/2 <= 30mA (milliamps).
+       e) Type-2 (1500/1A ratio): For Cores 1,2,4,5: Vk >= 1500V, Ie @ Vk/2 <= 40mA (milliamps).
+       f) Type-2 (750/1A ratio): For Cores 1,2,4,5: Vk >= 750V, Ie @ Vk/2 <= 60mA (milliamps).
+
+B. 220kV System CT Specifications
+   1. Nominal System Voltage: 220kV
+   2. Highest System Voltage: 245 kV
+   3. Mounting: Pedestal
+   4. Rated short time withstand current: 40 kA for 1 Second
+   5. Standard Ratios:
+      a) Type I: 1600-800/1A, 5C
+      b) Type II: 800-400/1A, 5C
+      c) Other available: 2400-1200-600/1A, 5C
+   6. Core Purpose (Type 1 & 2):
+      a) Core 1: Main Protection (Class: PS)
+      b) Core 2: Main/Backup Protection (Class: PS)
+      c) Core 3: Metering (Class: 0.2S)
+      d) Core 4: Bus Bar Protection (Class: PS)
+      e) Core 5: Bus Bar Protection (Class: PS)
+    7. Rated dynamic withstand current: 100 kA (peak)
+    8. Basic Insulation: 1050 kVp (kV peak)
+    9. Switching Impulse withstand voltage: NA (Not Applicable)
+    10. One minute power frequency withstand Voltage (rms) for primary: 460 kV
+    11. Minimum creepage distance of insulator housing: 6125 mm
+    12. Mounting Details: 4 holes of 30 mm dia. Spacing, 700x700mm.
+    13. Core Class of accuracy: For Type 1 & 2, Cores 1,2,4,5 are PS Class; Core 3 is 0.2S Class.
+    14. Core Burden: For Type 1 & 2, Core 3 is 15 VA.
+    15. Core Knee point voltage (Vk) & Excitation current (Ie):
+        a) Type-1 (1600/1A ratio): For Cores 1,2,4,5: Vk >= 1600V, Ie @ Vk/2 <= 30mA (milliamps).
+        b) Type-1 (800/1A ratio): For Cores 1,2,4,5: Vk >= 800V, Ie @ Vk/2 <= 50mA (milliamps).
+        c) Type-2 (800/1A ratio): For Cores 1,2,4,5: Vk >= 800V, Ie @ Vk/2 <= 30mA (milliamps).
+        d) Type-2 (400/1A ratio): For Cores 1,2,4,5: Vk >= 400V, Ie @ Vk/2 <= 50mA (milliamps).
+
+C. 132kV / 110kV / 100kV System CT Specifications
+   1. Nominal System Voltage: 132kV, 110kV, or 100kV
+   2. Highest System Voltage: 145 kV
+   3. Mounting: Pedestal
+   4. Rated short time withstand current: 40 kA for 1 Second
+   5. Standard Ratios:
+      a) Type I: 1600-800/1A, 5C
+      b) Type II: 800-400/1A, 5C
+      c) Other available: 2400-1200-600/1A, 5C and 400-200-100/1A, 5C
+   6. Core Purpose (Type 1):
+      a) Core 1: Main Protection (Class: PS)
+      b) Core 2: Main/Backup Protection (Class: PS)
+      c) Core 3: Metering (Class: 0.2S)
+      d) Core 4: Bus Bar Protection (Class: PS)
+   7. Core Purpose (Type 2):
+      a) Core 1: Main Protection (Class: PS)
+      b) Core 2: Main/Backup Protection (Class: PS)
+      c) Core 3: Metering (Class: 0.2S)
+   8. Rated dynamic withstand current: 100 kA (peak)
+   9. Basic Insulation: 650 kVp (kV peak)
+   10. Switching Impulse withstand voltage: NA (Not Applicable)
+   11. One minute power frequency withstand Voltage (rms) for primary: 275 kV
+   12. Minimum creepage distance of insulator housing: 3625 mm
+   13. Mounting Details: 4 holes of 30 mm dia. Spacing, 600x600mm.
+   14. Core Class of accuracy: For Type 1 & 2, Cores 1,2,4,5 are PS Class; Core 3 is 0.2S Class.
+   15. Core Burden: For Type 1 & 2, Core 3 is 15 VA.
+   16. Core Knee point voltage (Vk) & Excitation current (Ie):
+       a) Type-1 (1600/1A ratio): For Cores 1,2,4,5: Vk >= 1600V, Ie @ Vk/2 <= 30mA (milliamps).
+       b) Type-1 (800/1A ratio): For Cores 1,2,4,5: Vk >= 800V, Ie @ Vk/2 <= 50mA (milliamps).
+       c) Type-2 (800/1A ratio): For Cores 1,2,4,5: Vk >= 800V, Ie @ Vk/2 <= 30mA (milliamps).
+       d) Type-2 (400/1A ratio): For Cores 1,2,4,5: Vk >= 400V, Ie @ Vk/2 <= 50mA (milliamps).
+
+D. 33kV / 22kV / 11kV System CT Specifications
+   1. Nominal System Voltage: 33kV, 22kV, or 11kV
+   2. Highest System Voltage: 36 kV
+   3. Rated short time withstand current: 26.2 kA for 1 Second
+   4. Standard Ratios:
+      a) Type I: 1600-800/1A, 4C
+      b) Type II: 400-200/1A, 3C
+   5. Core Purpose (Type 1):
+      a) Core 1: Protection (Class: PS)
+      b) Core 2: Protection (Class: PS)
+      c) Core 3: Metering (Class: 0.2S)
+      d) Core 4: Bus Bar Protection (Class: PS)
+   6. Core Purpose (Type 2):
+      a) Core 1: Protection (Class: PS)
+      b) Core 2: Protection (Class: PS)
+      c) Core 3: Metering (Class: 0.2S)
+      d) Core 4: Bus Bar Protection (Class: PS)
+      e) Core 5: (No purpose listed)
+   7. Rated dynamic withstand current: 65.5 kA (peak)
+   8. Basic Insulation: 170 kVp (kV peak)
+   9. Switching Impulse withstand voltage: NA (Not Applicable)
+   10. One minute power frequency withstand Voltage (rms) for primary: 70 kV
+   11. Minimum creepage distance of insulator housing: 900 mm
+   12. Mounting Details: 4 holes of 30 mm dia. Spacing, 450x450mm.
+   13. Core Class of accuracy:
+       a) Type 1: Cores 1,2,4 are PS Class; Core 3 is 0.2S Class.
+       b) Type 2: Cores 1,2 are PS Class; Core 3 is 0.2S Class.
+   14. Core Burden: For Type 1 & 2, Core 3 is 15 VA.
+   15. Core Knee point voltage (Vk) & Excitation current (Ie):
+       a) Type-1 (1600/1A ratio): For Cores 1,2,4: Vk >= 1600V, Ie @ Vk/2 <= 40mA (milliamps).
+       b) Type-1 (800/1A ratio): For Cores 1,2,4: Vk >= 800V, Ie @ Vk/2 <= 75mA (milliamps).
+       c) Type-2 (400/1A ratio): For Cores 1,2: Vk >= 400V, Ie @ Vk/2 <= 75mA (milliamps).
+       d) Type-2 (200/1A ratio): For Cores 1,2,4,5: Vk >= 200V, Ie @ Vk/2 <= 150mA (milliamps).
+
+3.2 - Factory Acceptance Tests
+
+Prior to dispatch of the CTs as per order given, the manufacturer conducts number of type tests and routine
+to ensure the standards/specifications mentioned in presence of the Inspector at the time of inspection.
+Various tests carried out in presence of MSETCL Engineer are
+
+3.2 A - Type Tests
+Note: These tests shall be carried out by manufacturer in the presence of MSETCL representative
+
+Rule Block: Required Tests as per IEC Standards
+The following tests are required as per IS 2705-Part I to IV, IEC 61869-II, and (60044 Part I - V):
+1. Temperature-rise test
+2. Lightning Impulse voltage withstand test on primary terminals
+3. Switching Impulse test (Wet) for CTs (Current Transformers) of 400kV class
+4. Wet test for outdoor type current transformers
+5. Electromagnetic Compatibility tests / RIV Test
+6. Tests for accuracy
+7. Verification of the degree of protection by enclosures
+8. Enclosure tightness test at ambient temperature
+9. Pressure test for the enclosure
+10. Short-time current tests
+
+In case type tests are conducted earlier than 5 years, the tests shall be carried out by manufacturer in the presence of MSETCL representative, free of cost, before submission of equipment drawing for approval
+
+a. Temperature coefficient Test: Prior to starting of the test, the capacitance and tan delta measurements are carried out at 28°C (i.e. room temperature). The complete CT was placed inside heating chamber (i.e. oven) & is heated to a temperature of 90°C. The temperature is maintained to 90°C and the CT is kept in the chamber for more than 12 hours, in order to ensure uniform heating of active part. Then the CT immediately tested for the capacitance and tan delta measurements in hot conditions only. The measurements in hot conditions must be within permissible limits.
+
+b. Thermal Stability Test: In this test, the CT primary terminals are short circuited by using copper flexible. All the secondary “protection cores” are connected in parallel and voltage is applied across the secondary circuit in order to circulate the rated primary current in the shorted primary winding. The circulating primary current can be measured by connecting an ammeter in secondary winding of “metering core”. While the current circuit is energized, a voltage is applied between primary and earth.
+Winding resistances of all the secondary windings are measured before the test. The capacitance and tan delta are measured between primary and Cy. The temperatures are measured on different locations of CT by using a leaf type thermometer at an interval of one hour.
+The test is continued till the tan delta gets stabilized and temperature steady state (i.e. Temperature rise less than or equal to 1°C) was attained.
+
+c. Sealing Test: A pressure of 1.1 kg/cm2 is applied by pressing the metallic bellow of the CT for 12 hrs. The oil leakage is observed if any.
+
+3.2 B - Special Tests:
+Special Tests (as per IS 2705, Part I to IV, IEC 61869)
+
+The following special tests are required:
+1. Chopped lightning impulse voltage withstand test on primary terminals
+2. Multiple chopped impulse test on primary terminals
+3. Measurement of capacitance and dielectric dissipation factor
+4. Transmitted overvoltage test
+5. Mechanical tests
+6. Gas dew point test (In case of SF6 CTs)
+7. Determination of the instrument security factor (FS) of measuring
+8. DGA & Other oil Tests
+
+Note: In addition to type tests specified in 3.2 A manufacturer shall have successfully conducted above
+special tests on current transformers and reports thereof shall be within 5 years from the date of opening of
+tender. In case special tests are conducted earlier than 5 years, the tests shall be carried out by manufacturer in
+the presence of MSETCL representative, free of cost, before submission of equipment drawing for approval.
+
+3.2 C - Routine/Acceptance tests:
+Routine/Acceptance Tests (as per IS 2705, Part I to IV, IEC 61869)
+
+The following routine/acceptance tests are required:
+1. Visual and dimensional check
+2. Power-frequency voltage withstand tests on primary terminals
+3. Partial discharge measurement
+4. Power frequency voltage withstand tests between-sections
+5. Power frequency voltage withstand test on secondary
+6. Tests for accuracy according to accuracy class (Ratio error, Phase angle error, Turns ratio for PS Class, Composite error test for ensuring for low reactance)
+7. Verification of terminal markings and polarity
+8. Lightning impulse test to be conducted on random sample of the batch & to be witnessed by MSETCL inspector
+9. Composite error test by direct method as per IS 2705-3, Annexure A A-5 & A-6; Composite error test by indirect method
+10. Enclosure tightness test at ambient Temperature
+11. Pressure test for the enclosure
+12. Determination of the secondary winding resistance
+13. Test for rated knee point voltage; Measurement of exciting current at rated knee point voltage
+14. Inter-turn overvoltage test
+15. Verification of ISF
+16. Dielectric test on random sample before Heat run test
+17. Heat run test on random sample
+18. Dielectric test on random sample after Heat run test
+19. Measurement of Capacitance and tan delta for each CT of the lot
+
+Note: Temperature rise test and lightning impulse test shall be carried out on random sample of the batch.
+
+3.3 - Pre-commissioning Tests (Field Tests)
+
+Usually, to test the CT, high voltage and high current set up is not available at site. Therefore to ensure the healthiness of the CT, some low voltage tests are taken, as a standard practice of MSETCL. During commissioning of the CTs, each CT is tested individually for the following tests. Some Checks/ Tests applicable for CTs are 
+1. Polarity test for CT : To ascertain whether the polarity markings are correct or not as per drawing.
+2. Knee Point Voltage Measurement (Magnetization characteristics) of CT : To prove that the turns of CTs secondary windings are not short circuited and to check healthiness of CT cores. The magnetizing currents at kPV (Knee point voltage) shall be less than the specified value. The ratio of secondary and primary voltage shall also be measured.
+3. Ratio test for CT : The ratio errors of the primary to the secondary currents should within specified ratio errors.
+4. IR measurement of CT (Primary & Secondary windings) : Changes in the normal IR value of CT indicate abnormal conditions such as presence of moisture, dirt, dust, crack in insulator of CT and degradation of insulation.
+5. DGA test of CT oil : This test shall be conducted after 30 days of commissioning. The purpose is to identify evolving faults in the CT and DGA values shall be comparable with factory values (if available)
+
+3.3 A - Insulation Resistance (IR) Measurement
+
+To ensure that each winding of the current transformer has sufficient insulation resistance with respect to earth (i.e. CT body) and between each other Core. IR values to be measured and recorded. Precaution should be taken that the wire connected to line terminal of insulation tester is free from any type of earth (from other wire, ground, metallic object).
+
+Equipment\ Kits required for testing
+1] High Voltage Insulation Tester
+   Procedure
+   1. Connect High Voltage Insulation Tester as given in fig 3.3A1 to A4
+   2. The voltage range should be selected as per format given below.
+   3. Voltage should be injected usually for 1 min, or till the measurement become steady whichever is lower.
+   4. Remove the connected earthing to system involving CT under test, if any put on prior to making the IR tester connection, and disconnect the connected terminals of CT marshalling box, 	if any going to CRP.
+   5. The CT body/tank earthing should be kept.
+
+   KIT DETAILS
+   Make & SI. No of testing kit:
+   Date of calibration of the kit :
+   Date of Testing/Measurement :
+   Ambient temp in °C:
+
+Insulation Resistance (IR) Test Procedures
+
+a) Primary to Earth and Core Insulation Resistance Measurement (Using 5/10kV)
+This test requires recording the following values in M Ohms (Megaohms) for the R, Y, and B phases:
+PRIMARY - EARTH
+PRIMARY - CORE I
+PRIMARY - CORE II
+PRIMARY - CORE III
+PRIMARY - CORE IV
+PRIMARY - CORE V
+
+b) Core to Earth Insulation Resistance Measurement (Using 500V/1kV)
+This test requires recording the following values in M Ohms (Megaohms) for the R, Y, and B phases:
+SECONDARY CORE I - EARTH
+SECONDARY CORE II - EARTH
+SECONDARY CORE III - EARTH
+SECONDARY CORE IV - EARTH
+SECONDARY CORE V - EARTH
+
+c) Core to Core Insulation Resistance Measurement (Using 500V/1kV)
+This test requires recording the following values in M Ohms (Megaohms) for the R, Y, and B phases:
+CORE I - CORE II
+CORE I - CORE III
+CORE I - CORE IV
+CORE I - CORE V
+CORE II - CORE III
+CORE II - CORE IV
+CORE II - CORE V
+CORE III - CORE IV
+CORE III - CORE V
+CORE IV - CORE V
+
+d) Check IR value between tan delta point and earth at 1 kV in secondary box
+This test requires recording the value in M Ohms (Megaohms) for the R, Y, and B phases between:
+tan delta - Earth Point
+
+Safety precaution:
+During testing “Do not touch the live Part”. Also, while carrying out the test for Core to Earth and Core to Core measurement, the voltage range on earth tester should be kept at range of 500V/ 1 kV.
+
+3.3 B - Ratio Test
+In MSETCL, the rated secondary current is commonly standardized at 1 ampere. Sometimes it may be used as 5 ampere. Ratio test confirms the rated transformation ratio of the CT as per name plate specification. For example, Rated primary current is 400A & rated secondary current is 1 A, it means that the CT would provide an output current of 1 ampere when the primary is applied with 400 amperes.
+
+Equipment\ Kits required for testing
+1] Analog Multimeter or mA range Ammeter
+2] C.T. Injection Kit or Loading Transformer
+3]CT Analyzer.
+
+CT analyzer kit manual is attached in Annexure.
+Procedure:-
+1. Connect CT Injection Kit as shown in fig.3.3 B1 The CT injection kit is a combination of a Single phase auto-transformer (i.e. Dimmer) and Loading transformer. At the same time, all the secondary cores of the CT shall be firmly short circuited, NO secondary wiring to be open.
+
+2. Current is injected in CT primary by varying the Dimmer. The current usually injected in multiples of 10, i.e. 40A, SOA, 100A or as per the site requirements (i.e. cable capacity, loading transformer capacity etc).
+
+3. The secondary current in each secondary core is measured by clamp meter 
+
+NOTE: While injecting the current, please ensure that no secondary winding remains open. If any of the
+core remains opened, current will not be injected from primary side, or sometimes the deflection of dimmer
+required to inject the current will be much higher.
+
+KIT DETAILS
+Make & SI. No of testing kit:
+Date of Last calibration of the kit :
+Date of Testing/Measurement:
+Ambient temp in ° C:
+
+Primary Injection through Primary Injection Kit at Primary Terminal P1 — P2 Measure the current on the secondary Terminals
+
+Safety precautions:
+- Care must be taken that, the secondary of a current transformer is not disconnected/opened while current is flowing in the primary, as the CT secondary will attempt to continue driving current across the effectively infinite impedance. This will produce a high voltage across the open secondary (into the range of several kilovolts in some cases), which may cause arc. The high voltage produced will either permanently affect the accuracy of the transformer or damage the current transformer. And such high voltage at CT secondary is in turn to dangerous for operating personal and the equipments connected in secondary circuit.
+- Before starting the current injection test on commissioned CT, it should be ensured that the LBB, Load Trimming Scheme protection of that particular bay is made OFF electrically and logically.
+- When this test is carried on an already commissioned CT the sec. current is to be measured in the relay/meter directly using the Clamp meter except the busbar.
+- The sec. core of the CT used for bus-bar is to be disconnected in the MB/TTB and the current is measured there.( For non numerical bus bar). In case of numerical bus bar the current can be measured at relay terminals, since the isolator logics shall take care of the bay out of service conditions.
+
+
+
+3.3 C- CT Secondary Resistance Measurement
+
+Firstly the resistance of CT secondary winding is measured. It is necessary while calculating the knee point voltage. By measuring it, the internal burden of the CT can be determined. Also the continuity of the circuitry can be confirmed. A CT with inadequate accuracy, or one that is overburdened, will not be able to drive the secondary current through the relays of the protection scheme. The same applies to a damaged core or shorted turns.
+
+Equipment\ Kits required for testing
+1] Digital Multimeter.
+   Procedure:
+   1. Connect the Ohm meter to secondary terminals of winding under test.
+   2. Wait until reading of meter get stabilized, once it is stable note down the reading.
+   3. Record the Normal temperature.
+   4. Convert resistance at 75°C using following formula
+   5. Resistance value should be less than given on nameplate
+      Where
+      R1 = Rct at Normal temperature °C
+      R2 = Ret converted @ 75°C
+      T1 = Normal temperature
+      J2 = Temperature @Rct converted (i.e. 75°C)
+      Then
+	R2 = R1[(T2+234.5)/(T1+234.5)]Ohms
+	so,
+	R2 (Ret converted @ 75°C) = ____Ohms
+
+3.3 D — Polarity Test
+
+All the CTs should be installed in such a way that one side of the CT should face either the “SOURCE” or the “LOAD”. Primary side of the CT is labeled with P1 and P2 markings. The label ‘P1’ defines the direction as current entering into the CT i.e. the P1 should face the “SOURCE”( BUS) side & P2 face the “LOAD” (Line or Transformer)side. The output (secondary) is designated with label ‘S1’ and ‘S2’. Usually the P1 side of the CT is kept faced towards the bus.
+
+The objective of this test is to ascertain the correctness of markings of Secondary windings’ start and end points (S1 & S2) with respect to primary (P1 & P2). Any Reversal by mistake will affect the stability of the protection as well as the metering.
+
+Equipment required
+1] 1.5 V Battery Cell 2 Nos.
+2] Analog Multimeter or mA range Ammeter
+
+Procedure
+1. A multi-meter preferably analogue type with dc mA range is used. The positive of meter is connected to S1 terminal of CT secondary core and negative to S2 terminal of the CT secondary core.
+2. The 1.5 V DC Battery cell is connected such that, the negative is connected to P2 terminal of primary while positive is connected to P1 terminal of the primary.
+3. When positive of battery is connected to P1 terminal of the CT, the meter connected in secondary shows some deflection of the pointer. To ensure the correctness, simultaneous make-break of the positive to P1 terminal is carried out.
+	A. If the deflection of the pointer is in forward direction, then polarity markings are correct
+	B. Else if the deflection of the pointer observed in reverse direction, then polarity markings are in-correct i.e. reverse, which later on needs to be corrected.
+
+3.3 E- Capacitance and Tan Delta Measurement
+
+Tan Delta, also called Loss Angle or Dissipation Factor testing, is a diagnostic method of testing electrical equipment to determine the integrity of the insulation. This is done to try to predict the remaining life expectancy of the equipment.
+With the help of this measurement of Dissipation Factor Tan 5 of high voltage insulation the incipient weaknesses in HV insulation can be detected. The most important benefit is to obtain a “Benchmark Reference Reading” of costly HV equipment when the equipment is new, clean, dry and free from impurities.
+If the insulation of equipment is free from defects, it approaches the properties of a perfect capacitor. It is very similar to a parallel plate capacitor with the conductor and the neutral being the two plates separated by the insulation material.
+In a perfect capacitor, the voltage and current are phase shifted 90 degrees and the current through the insulation is capacitive. If there are impurities in the insulation, like those mentioned above, the resistance ofthe insulation decreases, resulting in an increase in resistive current through the insulation. It is no longer a perfect capacitor. The current and voltage will no longer be shifted 90 degrees. It will be something less than 90 degrees. The extent to which the phase shift is less than 90 degrees is indicative of the level of insulation contamination, hence quality/reliability. This “Loss Angle” is measured and analyzed.
+
+Dissipation Factor:
+Dissipation factor/loss factor (Tan delta)is defined as the ratio of resistive component(Ir) of current to that of capacitive current (Ic) flowing in an insulating material.
+To measure dissipation factor/loss factor (Tan delta) and Capacitance measurement of EHV class CTs by applying test voltages upto 10kV
+
+Power Factor:
+Power factor is the ratio of resistive current to that of total current. For very low value of resistive currents, values of dissipation factor and power factor are same (upto 2%).
+
+UST (Ungrounded Specimen Test):
+Test set connected for Ungrounded Specimen Test mode. This is used when specimen is isolated from earth e.g. Transformer bushing, CTs with test tap, CVTs and CB voltage grading capacitors. The test mode is often used to reduce the effect of stray capacitance losses to ground, and to reduce the effect of interference pickup from energized apparatus.
+
+GST (grounded specimen test):
+Test set connected for grounded specimen test mode. This is used when specimen do not have two specific points (isolated from ground) for Tan delta measurement e.g. Transformer/Reactor winding, CTs without test
+
+TEST EQUIPMENT
+10 kV Capacitance and Tan Delta test set having normal and reverse mode of operation as well as Interference
+Suppression Units.
+PRECAUTIONS
+a) There should be no joints in testing cables.
+b) Test leads should not touch any live part.
+c) Never connect the test set to energised equipment
+d) The ground cable must be connected first and removed at last
+e) High voltage plugs should be free from moisture during installation and operation.
+f) It should be ensured that whole testing equipment alongwith Operation Manual of the kit testing
+procedures are available at testing site. Testing must be carried out in presence of testing personnel
+only.
+g) After testing with high voltage (10 kV), test terminals must be grounded before beingtouched by
+any personnel.
+
+Procedure for CTs with test taps:
+1. Tan delta tap should be disconnected from ground.
+2. High voltage lead from tan delta kit should be applied to primary(HV) Terminal and LV lead should be connected to the Tan delta test tap.
+3. Before applying HY, interference is to be nullified using Interference Suppression unit (ISU).
+4. Measurements have to be taken in UST — Mode.
+5. Standard procedure(as specified by kit supplier) for measuring capacitance and tan delta in charged switchyard/induced voltage conditions should be followed for measurement of capacitance and tan delta values.
+6. Measurement to be carried out at 2kV and then at 10kV.
+7. Carry out the measurements in main and reverse mode/polarity and then compute the average value.
+
+KIT DETAILS
+Make of testing kit:
+Date of calibration:
+Date of Testing/Measurement:
+Ambient temperature:
+
+Permissible Limits Tan 8 0.007 (max.) and Rate of rise in Tan Delta 0.001 per year (max)
+Deviation of Capacitance value from factory value should be within + 5% of the rated value
+1. Since temperature correction factor for Tan-Delta depends on make, type and also aging conditions, the correction factors for different types / makes are different. Hence, no standard temperature correction factors can be applied.
+2. In case of violation of Tan-Delta the test results with temperature are to be referred to Manufacturer.
+
+Temperature correction factor for C and Tan Delta measurement
+1. At 10 degrees C, the correction factor is 0.8.
+2. At 15 degrees C, the correction factor is 0.9.
+3. At 20 degrees C, the correction factor is 1.
+4. At 25 degrees C, the correction factor is 1.12.
+5. At 30 degrees C, the correction factor is 1.25.
+6. At 35 degrees C, the correction factor is 1.40.
+7. At 40 degrees C, the correction factor is 1.55.
+8. At 45 degrees C, the correction factor is 1.75.
+9. At 50 degrees C, the correction factor is 1.95.
+
+3.3 F - Knee Point Test (Only protection core)
+
+This test is performed to ensure that the CT secondary core is not saturated during fault conditions i.e. high currents in primary and the magnetizing current at Vk/2 is within limits.
+
+Usually the manufacturers provide a standard formula for calculation of Knee point voltage on the CT Name plate. By using the given formula, the Knee point voltage (Vk) is calculated mathematically. Then the voltage is applied in steps of Vk/4 upto 75% of Vk. later on it is applied in steps of 10 % Vk. The current is measured at each step, and the graph is plotted as shown below.
+
+It has following four regions:
+1) Ankle — where rate of rise of flux density is slower as compared rise in exciting Amp-turns.
+2) Linear — where rise in B is proportional to that in AT.
+3) Knee- where C.T. begins to saturate.
+4) Saturation — No rise in B despite rise in AT. Secondary output of C.T. disappears & it acts as an open circuit. C.T. becomes permanently magnetized.
+
+Knee Point Voltage is normally defined as the voltage at which 10% increase in the applied voltage
+causes 30 to 50% increase in secondary current. The magnetization current at rated Knee Point Voltage
+should not be more than the specified/designed value. A curve can be drawn between applied voltage
+and magnetizing current
+From the curve it can be implied that up to rated KPV (Knee Point Voltage), the VI curve should be almost
+a straight line. However, if this line is not linear, this indicates that the magnetizing characteristics are not
+desirable. If the slop of the curve starts increasing, it indicates that magnetizing induction becomes low and
+total primary current is utilized in exciting the core alone. Consequently, output of CT secondary disappears
+
+Test Equipment:
+1) Voltage source of 5kV,
+2) Voltmeter of range 0 to 5 kV,
+3) Ammeter of range 0 to 500 Amps,
+4) Testing leads/cables etc.
+
+Precautions:-
+1. There should be no joints in testing leads/cables.
+2. It should be ensured that whole testing equipment along with testing procedures are available at testing site. Testing must be carried out in presence of testing personnel only
+
+Procedure:-
+1) Make connections
+2) Keep the remaining secondary cores open.
+3) Connect the 2kV PT at secondary Terminal through Dimmer.
+4) After making proper connections, applied voltage is increased from zero to rated Knee Point Voltage in steps of 25%, 50%, 75% and 100%.
+5) Measure the current drawn by the CT secondary core at respective applied voltages and record the test results
+6) Test should be carried out for all ratios of each protection core.
+7) Test should be carried out upto 110% of the calculated Vk.
+
+Acceptance Criteria
+1) Excitation Current measured at specified knee point voltage shall be less than the value given on name plate.
+2) Excitation current measured at 110%of knee point voltage should be equal to or less than 1.5 times the excitation current measured at 100%.
+
+3.3 G - Phase Angle Error Test
+This test is to be carried out if only CT analyzer kit available. Test procedures may be referred in CT Analyzer kit manual available in annexure.
+
+3.3 H - Core confirmation and Injection u C&R Panel (relay and meter terminal
+By injecting a pre determined current into the CT primary, all the wiring carried out in CT secondary up to
+control and relay panel can be checked thoroughly.
+
+- Single phase CT injection
+Procedure:
+1. Connect the test set up
+2. Confirm the relays and meters are set properly with the connected CT ratio.
+3. Inject the current proportionate to the connected CT ratio.
+4. Measure the CT secondary current in all cores as well as in all meters and relays and confirm the connected CT ratio.
+5. Measure the current of respective phase in all meters and relays in C & R panel.
+6. Short the secondary cores one by one in CT MB, and confirm whether the current becomes zero in that respective circuit of meter or relay.
+
+- Phase-Phase (Two Phase) CT injection
+Procedure
+1) Make connection for Phase-Phase CT injection i.e. two CTs in series, as shown in fig. 3.3 H2
+2) Inject the current proportionate to the connected CT ratio.
+3) Measure the CT secondary current in respective phase for all cores as well as in all meters and relays and confirm the connected CT ratio.
+4) Measure and Confirm, the current flowing through earth is zero.
+5) Carry out same for combination of next two phases.
+6) If the current flowing through earth in all cases is zero, then the polarity of all CTs is correct, else the any one polarity connected is reverse. Therefore carry out the polarity test again.
+
+3.3 T- Aux CT Testing
+There are several applications for auxiliary current transformers in switchgear, including matching ratios of main CTs, stepping up the secondary current of main CTs for greater sensitivity in metering or relaying, and combining several main CT secondary circuits for totalized metering (i.e. summation CTs).
+Auxiliary CTs are available in almost any ratio you might need. These CTs can be a very useful tool in complex or specialized CT circuits like busbar, differential protections having uneven CT ratios. However, their use may create a burden problem for the main CTs if care is not used in the application of auxiliary CTs.
+
+Various tests carried out on auxiliary CTs are,
+1. Polarity Test
+2 Ratio Test
+3. Secondary winding resistance measurement
+4. Knee point voltage test
+
+While accuracy test, auxiliary core is connected as shown above and thus accuracy performance is demonstrated with auxiliary winding in line with IEC 60044.1
+
+USE OF AUXILIARY WINDING ON MEASUREMENT CLASS CORE OF CURRENT TRANSFORMER
+Assume CT Specifications:-
+145 kV CT : 2000-1000/1A 5VA 0.28 FS 10
+72.5 kV CT : 2000-1000/1A 5VA 0.28 FS 10
+2000-1000/5A 5VA 0.28 FS 10
+
+Where accuracy class is specified as 0.2S and instrument security factor is specified as 10.
+
+All these CTs are designed with single primary turn and hence Ampere-turns (AT) works out to 1000 X 1= 1000 for the lowest CT ratio (i.e. 1000/1A).
+In order to arrive at the minimum cross sectional area of the core required to satisfy SVA with ISF 10 as per the specifications, below are the design considerations
+
+VA=4.44 x Bm x An x F x AT
+
+Where,
+VA : Rated Burden in VA
+Bm: Operating Flux Density in Tesla
+An : Net area of core cross section in Sq Meter
+F : Frequency
+Ns : No of Secondary turns
+
+In case of offered CTs,
+VA: 5
+Bm : Saturation Bm / FS = 2.25/10 = 0.225 Tesla for CRGO = 0.77/10 = 0.077 Tesla for Nickel Core (i.e. Mu Metal)
+An : To be Calculated
+F : 50 Hz
+AT : 1000
+
+Minimum Net core cross section area in sq. meter for CRGO works out to be 9.39 X 10-6 and for MuMetal 2.74 X 10-5. This core area satisfies the requirement of Burden and ISF.
+However at above flux density we are unable to meet the ratio and phase angle errors within the limits of 0.2s class as defined by IEC 60044.1 due to below reasons
+CRGO: In order to achieve accuracy performance as indicated above we need to reduce operating flux density to achieve minimum excitation force (A/M) and thus core area increases with increase in ISF as calculated by the formula above.
+Mu-Metal: Since Mu Metal has excellent excitation characteristics over CRGO, we do not need to reduce the operating flux density however it is practically impossible to have such a small cross section area of the core in view of manufacturing feasibility and hence we need to increase cross sectional area of the CT Core for mechanical rigidity during manufacturing. Thus increase in core area which reduces operating flux density and hence increase in ISF.
+This design limitation is applicable for all utility specifications and hence in order to overcome this limitation caused by properties of the material and manufacturing feasibility, it is a worldwide practice to use two cores for measurement class CTs with different purpose
+Main Core to be designed to meet accuracy requirements and auxiliary core to meet ISF requirements.
+Auxiliary core is designed at the required flux density (as calculated above) in order to meet ISF requirements. Both these cores are connected in parallel with the burden as indicated below. In case of fault current reaching more than FS value, flux in auxiliary core will reach to its saturation and will saturate creating very low reactance path for current to flow thru it and hence entire current will flow thru auxiliary winding. While accuracy calculations are worked out they take care of effect of auxiliary core on main core and thus accuracy is guaranteed with auxiliary core.
+
+3.8 - Standards for Current Transformer
+3.8 A - List of Standards for Current Transformer.
+1. IS-2165: Insulation co-ordination of highest voltages for equipment.
+2. IS-2705(I-IV): This standard includes:
+   Part I: General Requirements.
+   Part II: Measuring Current transformers.
+   Part III: Protective Current transformers.
+   Part IV: Protective Current transformers of special purpose applications (PS class).
+3. IS-2099: High voltage porcelain bushing.
+4. IS-3347: Dimensions of porcelain transformer bushing.
+5. IS-2071: Method of high voltage testing.
+6. IS-335: Insulation oil for transformers and switchgears.
+7. IS-2147: Degree of protection provided by enclosures for low voltages, switchgear and control.
+8. IEC-185: Current transformers.
+9. IEC-270: Partial discharge measurement.
+10.IEC-44(4): Instrument transformer measurement of PDs (Partial Discharges).
+11.IEC-171: Insulation co-ordination.
+12.IEC-60: High voltage test techniques.
+13.IEC-8263: Method of RIV tests on high voltage insulators.
+14.IEC-60044-1-2003: International standard for instrument transformers.
+15.IEC-60044-2: (No title listed)
+16.IEC-61869-1,2: International standard for instrument transformers.
+17.IS-11322: Partial Discharge Test.
+18.Indian Electricity Rules, 1956. (No standard number listed)
+19.IEC-815: Porcelain housing for instrument transformers.
+20.AS 1675-1986: Australian standard.
+21.ANSI C.57.13-1978: American standard.
+22.BS 3938-1973: British standard.
+23.BS 7626-1993: British standard.

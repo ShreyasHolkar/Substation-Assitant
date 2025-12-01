@@ -1,0 +1,1729 @@
+[
+  {
+    "id": "auto-1",
+    "question": "According to the rules, what does the document say about: \"In the case of protection CT s, the...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "2589fd34-571b-44d6-8375-ce6b31df3af9"
+    ],
+    "expected_answer": "In the case of protection CT s, the CT s should pass both the ratio and phase errors at the specified accuracy class, usually 5P or 10P, as well as composite error at the accuracy limit factor of the CT."
+  },
+  {
+    "id": "auto-2",
+    "question": "According to the rules, what does the document say about: \"Short time rating: The value of primary current...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "522d033d-a01f-4a08-96cc-cd3daeef898f"
+    ],
+    "expected_answer": "Short time rating: The value of primary current (in kA) that the CT should be able to withstand both thermally and dynamically without damage to the windings, with the secondary circuit being short-circuited."
+  },
+  {
+    "id": "auto-3",
+    "question": "According to the rules, what does the document say about: \"These CTs have to protect against fault hence...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "4d4e75bc-eba9-41e5-bb2d-09eaff7146c7"
+    ],
+    "expected_answer": "These CTs have to protect against fault hence these CTs are not supposed to saturate during fault current and they should transform secondary current exactly replica of fault current."
+  },
+  {
+    "id": "auto-4",
+    "question": "According to the rules, what does the document say about: \"As per accuracy concern the metering CT should...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "4d4e75bc-eba9-41e5-bb2d-09eaff7146c7"
+    ],
+    "expected_answer": "As per accuracy concern the metering CT should be more accurate under normal operating condition.....i.e."
+  },
+  {
+    "id": "auto-5",
+    "question": "According to the rules, what does the document say about: \"CT should be more accurate under normal operating...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "a0b7792a-355a-465d-8995-65b01d0f28fb"
+    ],
+    "expected_answer": "CT should be more accurate under normal operating condition.....i.e."
+  },
+  {
+    "id": "auto-6",
+    "question": "According to the rules, what does the document say about: \"3.2 - Factory Acceptance Tests Prior to dispatch...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "d353011b-a1cf-4b9f-ba1e-3f5b982b4896"
+    ],
+    "expected_answer": "3.2 - Factory Acceptance Tests Prior to dispatch of the CTs as per order given, the manufacturer conducts number of type tests and routine to ensure the standards/specifications mentioned in presence of the Inspector at the time of inspection."
+  },
+  {
+    "id": "auto-7",
+    "question": "According to the rules, what does the document say about: \"Various tests carried out in presence of MSETCL...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "d353011b-a1cf-4b9f-ba1e-3f5b982b4896"
+    ],
+    "expected_answer": "Various tests carried out in presence of MSETCL Engineer are 3.2 A - Type Tests Note: These tests shall be carried out by manufacturer in the presence of MSETCL representative Rule Block: Required Tests as per IEC Standards The following tests are required as per IS 2705-Part I to IV, IEC 61869-II, and (60044 Part I - V): 1."
+  },
+  {
+    "id": "auto-8",
+    "question": "According to the rules, what does the document say about: \"Short-time current tests In case type tests are...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "5372e94f-c2c8-4195-ad90-efe743ffc5d2"
+    ],
+    "expected_answer": "Short-time current tests In case type tests are conducted earlier than 5 years, the tests shall be carried out by manufacturer in the presence of MSETCL representative, free of cost, before submission of equipment drawing for approval a."
+  },
+  {
+    "id": "auto-9",
+    "question": "According to the rules, what does the document say about: \"The temperature is maintained to 90°C and the...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "5372e94f-c2c8-4195-ad90-efe743ffc5d2"
+    ],
+    "expected_answer": "The temperature is maintained to 90°C and the CT is kept in the chamber for more than 12 hours, in order to ensure uniform heating of active part."
+  },
+  {
+    "id": "auto-10",
+    "question": "According to the rules, what does the document say about: \"The measurements in hot conditions must be within...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "7d38f593-0729-42fb-9fae-8942e7e30ae8"
+    ],
+    "expected_answer": "The measurements in hot conditions must be within permissible limits."
+  },
+  {
+    "id": "auto-11",
+    "question": "According to the rules, what does the document say about: \"The temperatures are measured on different locations of...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "7d38f593-0729-42fb-9fae-8942e7e30ae8"
+    ],
+    "expected_answer": "The temperatures are measured on different locations of CT by using a leaf type thermometer at an interval of one hour."
+  },
+  {
+    "id": "auto-12",
+    "question": "According to the rules, what does the document say about: \"leaf type thermometer at an interval of one...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "8352526b-00a4-47b1-89a5-6ede347dc1a1"
+    ],
+    "expected_answer": "leaf type thermometer at an interval of one hour."
+  },
+  {
+    "id": "auto-13",
+    "question": "According to the rules, what does the document say about: \"The oil leakage is observed if any....\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "8352526b-00a4-47b1-89a5-6ede347dc1a1"
+    ],
+    "expected_answer": "The oil leakage is observed if any."
+  },
+  {
+    "id": "auto-14",
+    "question": "According to the rules, what does the document say about: \"DGA & Other oil Tests Note: In addition...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "8352526b-00a4-47b1-89a5-6ede347dc1a1"
+    ],
+    "expected_answer": "DGA & Other oil Tests Note: In addition to type tests specified in 3.2 A manufacturer shall have successfully conducted above special tests on current transformers and reports thereof shall be within 5 years from the date of opening of tender."
+  },
+  {
+    "id": "auto-15",
+    "question": "According to the rules, what does the document say about: \"specified in 3.2 A manufacturer shall have successfully...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c452d518-0d72-4c46-ad74-75f0ceeeefd4"
+    ],
+    "expected_answer": "specified in 3.2 A manufacturer shall have successfully conducted above special tests on current transformers and reports thereof shall be within 5 years from the date of opening of tender."
+  },
+  {
+    "id": "auto-16",
+    "question": "According to the rules, what does the document say about: \"In case special tests are conducted earlier than...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c452d518-0d72-4c46-ad74-75f0ceeeefd4"
+    ],
+    "expected_answer": "In case special tests are conducted earlier than 5 years, the tests shall be carried out by manufacturer in the presence of MSETCL representative, free of cost, before submission of equipment drawing for approval."
+  },
+  {
+    "id": "auto-17",
+    "question": "According to the rules, what does the document say about: \"Lightning impulse test to be conducted on random...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c452d518-0d72-4c46-ad74-75f0ceeeefd4"
+    ],
+    "expected_answer": "Lightning impulse test to be conducted on random sample of the batch & to be witnessed by MSETCL inspector 9."
+  },
+  {
+    "id": "auto-18",
+    "question": "According to the rules, what does the document say about: \"Lightning impulse test to be conducted on random...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "1ed426d2-8023-4e57-8310-76e85d233bdd"
+    ],
+    "expected_answer": "Lightning impulse test to be conducted on random sample of the batch & to be witnessed by MSETCL inspector 9."
+  },
+  {
+    "id": "auto-19",
+    "question": "According to the rules, what does the document say about: \"Measurement of Capacitance and tan delta for each...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "1ed426d2-8023-4e57-8310-76e85d233bdd"
+    ],
+    "expected_answer": "Measurement of Capacitance and tan delta for each CT of the lot Note: Temperature rise test and lightning impulse test shall be carried out on random sample of the batch."
+  },
+  {
+    "id": "auto-20",
+    "question": "According to the rules, what does the document say about: \"The magnetizing currents at kPV (Knee point voltage)...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "cc88ee17-26df-459c-9035-0150f21eabb8"
+    ],
+    "expected_answer": "The magnetizing currents at kPV (Knee point voltage) shall be less than the specified value."
+  },
+  {
+    "id": "auto-21",
+    "question": "According to the rules, what does the document say about: \"The ratio of secondary and primary voltage shall...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "cc88ee17-26df-459c-9035-0150f21eabb8"
+    ],
+    "expected_answer": "The ratio of secondary and primary voltage shall also be measured."
+  },
+  {
+    "id": "auto-22",
+    "question": "According to the rules, what does the document say about: \"Ratio test for CT : The ratio errors...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "cc88ee17-26df-459c-9035-0150f21eabb8"
+    ],
+    "expected_answer": "Ratio test for CT : The ratio errors of the primary to the secondary currents should within specified ratio errors."
+  },
+  {
+    "id": "auto-23",
+    "question": "According to the rules, what does the document say about: \"currents should within specified ratio errors....\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "1b8f5d84-89d9-48d6-9daa-e4399bf08432"
+    ],
+    "expected_answer": "currents should within specified ratio errors."
+  },
+  {
+    "id": "auto-24",
+    "question": "According to the rules, what does the document say about: \"DGA test of CT oil : This test...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "1b8f5d84-89d9-48d6-9daa-e4399bf08432"
+    ],
+    "expected_answer": "DGA test of CT oil : This test shall be conducted after 30 days of commissioning."
+  },
+  {
+    "id": "auto-25",
+    "question": "According to the rules, what does the document say about: \"The purpose is to identify evolving faults in...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "1b8f5d84-89d9-48d6-9daa-e4399bf08432"
+    ],
+    "expected_answer": "The purpose is to identify evolving faults in the CT and DGA values shall be comparable with factory values (if available) 3.3 A - Insulation Resistance (IR) Measurement To ensure that each winding of the current transformer has sufficient insulation resistance with respect to earth (i.e."
+  },
+  {
+    "id": "auto-26",
+    "question": "According to the rules, what does the document say about: \"Precaution should be taken that the wire connected...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "1b8f5d84-89d9-48d6-9daa-e4399bf08432"
+    ],
+    "expected_answer": "Precaution should be taken that the wire connected to line terminal of insulation tester is free from any type of earth (from other wire, ground, metallic object)."
+  },
+  {
+    "id": "auto-27",
+    "question": "According to the rules, what does the document say about: \"The voltage range should be selected as per...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "1b8f5d84-89d9-48d6-9daa-e4399bf08432"
+    ],
+    "expected_answer": "The voltage range should be selected as per"
+  },
+  {
+    "id": "auto-28",
+    "question": "According to the rules, what does the document say about: \"The voltage range should be selected as per...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "152a1c46-85d4-4f66-8b47-c0f9b5f87c42"
+    ],
+    "expected_answer": "The voltage range should be selected as per format given below."
+  },
+  {
+    "id": "auto-29",
+    "question": "According to the rules, what does the document say about: \"Voltage should be injected usually for 1 min,...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "152a1c46-85d4-4f66-8b47-c0f9b5f87c42"
+    ],
+    "expected_answer": "Voltage should be injected usually for 1 min, or till the measurement become steady whichever is lower."
+  },
+  {
+    "id": "auto-30",
+    "question": "According to the rules, what does the document say about: \"Remove the connected earthing to system involving CT...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "152a1c46-85d4-4f66-8b47-c0f9b5f87c42"
+    ],
+    "expected_answer": "Remove the connected earthing to system involving CT under test, if any put on prior to making the IR tester connection, and disconnect the connected terminals of CT marshalling box, if any going to CRP."
+  },
+  {
+    "id": "auto-31",
+    "question": "According to the rules, what does the document say about: \"The CT body/tank earthing should be kept....\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "152a1c46-85d4-4f66-8b47-c0f9b5f87c42"
+    ],
+    "expected_answer": "The CT body/tank earthing should be kept."
+  },
+  {
+    "id": "auto-32",
+    "question": "According to the rules, what does the document say about: \"CORE IV - CORE V d) Check IR...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "56555f57-78da-464c-8765-ac00cfe02009"
+    ],
+    "expected_answer": "CORE IV - CORE V d) Check IR value between tan delta point and earth at 1 kV in secondary box This test requires recording the value in M Ohms (Megaohms) for the R, Y, and B phases between: tan delta - Earth Point Safety precaution: During testing “Do not touch the live Part”."
+  },
+  {
+    "id": "auto-33",
+    "question": "According to the rules, what does the document say about: \"Also, while carrying out the test for Core...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "56555f57-78da-464c-8765-ac00cfe02009"
+    ],
+    "expected_answer": "Also, while carrying out the test for Core to Earth and Core to Core measurement, the voltage range on earth tester should be kept at range of 500V/ 1 kV."
+  },
+  {
+    "id": "auto-34",
+    "question": "According to the rules, what does the document say about: \"At the same time, all the secondary cores...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "2bab4bb3-c517-43c9-918d-862fa0a8aaf7"
+    ],
+    "expected_answer": "At the same time, all the secondary cores of the CT shall be firmly short circuited, NO secondary wiring to be open."
+  },
+  {
+    "id": "auto-35",
+    "question": "According to the rules, what does the document say about: \"No of testing kit: Date of Last calibration...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "993d3cfc-d7f0-4e82-b0e9-855577af63ce"
+    ],
+    "expected_answer": "No of testing kit: Date of Last calibration of the kit : Date of Testing/Measurement: Ambient temp in ° C: Primary Injection through Primary Injection Kit at Primary Terminal P1 — P2 Measure the current on the secondary Terminals Safety precautions: - Care must be taken that, the secondary of a current transformer is not disconnected/opened while current is flowing in the primary, as the CT secondary will attempt to continue driving current across the effectively infinite impedance."
+  },
+  {
+    "id": "auto-36",
+    "question": "According to the rules, what does the document say about: \"And such high voltage at CT secondary is...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "993d3cfc-d7f0-4e82-b0e9-855577af63ce"
+    ],
+    "expected_answer": "And such high voltage at CT secondary is in turn to dangerous for operating personal and the equipments connected in secondary circuit."
+  },
+  {
+    "id": "auto-37",
+    "question": "According to the rules, what does the document say about: \"And such high voltage at CT secondary is...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "7ffc1dbc-0186-4e91-ad82-c2c275f46cab"
+    ],
+    "expected_answer": "And such high voltage at CT secondary is in turn to dangerous for operating personal and the equipments connected in secondary circuit."
+  },
+  {
+    "id": "auto-38",
+    "question": "According to the rules, what does the document say about: \"- Before starting the current injection test on...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "7ffc1dbc-0186-4e91-ad82-c2c275f46cab"
+    ],
+    "expected_answer": "- Before starting the current injection test on commissioned CT, it should be ensured that the LBB, Load Trimming Scheme protection of that particular bay is made OFF electrically and logically."
+  },
+  {
+    "id": "auto-39",
+    "question": "According to the rules, what does the document say about: \"In case of numerical bus bar the current...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "7ffc1dbc-0186-4e91-ad82-c2c275f46cab"
+    ],
+    "expected_answer": "In case of numerical bus bar the current can be measured at relay terminals, since the isolator logics shall take care of the bay out of service conditions."
+  },
+  {
+    "id": "auto-40",
+    "question": "According to the rules, what does the document say about: \"Resistance value should be less than given on...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "6f561a58-336b-4cf3-92e4-10ce9413ff63"
+    ],
+    "expected_answer": "Resistance value should be less than given on nameplate Where R1 = Rct at Normal temperature °C R2 = Ret converted @ 75°C T1 = Normal temperature J2 = Temperature @Rct converted (i.e."
+  },
+  {
+    "id": "auto-41",
+    "question": "According to the rules, what does the document say about: \"75°C) Then R2 = R1[(T2+234.5)/(T1+234.5)]Ohms so, R2 (Ret...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "6f561a58-336b-4cf3-92e4-10ce9413ff63"
+    ],
+    "expected_answer": "75°C) Then R2 = R1[(T2+234.5)/(T1+234.5)]Ohms so, R2 (Ret converted @ 75°C) = ____Ohms 3.3 D — Polarity Test All the CTs should be"
+  },
+  {
+    "id": "auto-42",
+    "question": "According to the rules, what does the document say about: \"75°C) Then R2 = R1[(T2+234.5)/(T1+234.5)]Ohms so, R2 (Ret...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "90602283-829a-421f-871e-be9003e1a4be"
+    ],
+    "expected_answer": "75°C) Then R2 = R1[(T2+234.5)/(T1+234.5)]Ohms so, R2 (Ret converted @ 75°C) = ____Ohms 3.3 D — Polarity Test All the CTs should be installed in such a way that one side of the CT should face either the “SOURCE” or the “LOAD”."
+  },
+  {
+    "id": "auto-43",
+    "question": "According to the rules, what does the document say about: \"the P1 should face the “SOURCE”( BUS) side...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "90602283-829a-421f-871e-be9003e1a4be"
+    ],
+    "expected_answer": "the P1 should face the “SOURCE”( BUS) side & P2 face the “LOAD” (Line or Transformer)side."
+  },
+  {
+    "id": "auto-44",
+    "question": "According to the rules, what does the document say about: \"This is used when specimen do not have...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "61a659c6-1583-4244-9869-cb0328cd5bd0"
+    ],
+    "expected_answer": "This is used when specimen do not have two specific points (isolated from ground) for Tan delta measurement e.g."
+  },
+  {
+    "id": "auto-45",
+    "question": "According to the rules, what does the document say about: \"PRECAUTIONS a) There should be no joints in...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "61a659c6-1583-4244-9869-cb0328cd5bd0"
+    ],
+    "expected_answer": "PRECAUTIONS a) There should be no joints in testing cables."
+  },
+  {
+    "id": "auto-46",
+    "question": "According to the rules, what does the document say about: \"b) Test leads should not touch any live...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "61a659c6-1583-4244-9869-cb0328cd5bd0"
+    ],
+    "expected_answer": "b) Test leads should not touch any live part."
+  },
+  {
+    "id": "auto-47",
+    "question": "According to the rules, what does the document say about: \"PRECAUTIONS a) There should be no joints in...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "PRECAUTIONS a) There should be no joints in testing cables."
+  },
+  {
+    "id": "auto-48",
+    "question": "According to the rules, what does the document say about: \"b) Test leads should not touch any live...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "b) Test leads should not touch any live part."
+  },
+  {
+    "id": "auto-49",
+    "question": "According to the rules, what does the document say about: \"c) Never connect the test set to energised...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "c) Never connect the test set to energised equipment d) The ground cable must be connected first and removed at last e) High voltage plugs should be free from moisture during installation and operation."
+  },
+  {
+    "id": "auto-50",
+    "question": "According to the rules, what does the document say about: \"f) It should be ensured that whole testing...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "f) It should be ensured that whole testing equipment alongwith Operation Manual of the kit testing procedures are available at testing site."
+  },
+  {
+    "id": "auto-51",
+    "question": "According to the rules, what does the document say about: \"Testing must be carried out in presence of...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "Testing must be carried out in presence of testing personnel only."
+  },
+  {
+    "id": "auto-52",
+    "question": "According to the rules, what does the document say about: \"g) After testing with high voltage (10 kV),...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "g) After testing with high voltage (10 kV), test terminals must be grounded before beingtouched by any personnel."
+  },
+  {
+    "id": "auto-53",
+    "question": "According to the rules, what does the document say about: \"Tan delta tap should be disconnected from ground....\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "Tan delta tap should be disconnected from ground."
+  },
+  {
+    "id": "auto-54",
+    "question": "According to the rules, what does the document say about: \"High voltage lead from tan delta kit should...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "e005b577-b0fa-423d-b894-309453c0af94"
+    ],
+    "expected_answer": "High voltage lead from tan delta kit should be applied to primary(HV) Terminal and LV lead should be connected to the Tan delta test tap."
+  },
+  {
+    "id": "auto-55",
+    "question": "According to the rules, what does the document say about: \"Standard procedure(as specified by kit supplier) for measuring...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "15a91b70-59ba-48d9-927a-b84f85503bee"
+    ],
+    "expected_answer": "Standard procedure(as specified by kit supplier) for measuring capacitance and tan delta in charged switchyard/induced voltage conditions should be followed for measurement of capacitance and tan delta values."
+  },
+  {
+    "id": "auto-56",
+    "question": "According to the rules, what does the document say about: \"KIT DETAILS Make of testing kit: Date of...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "15a91b70-59ba-48d9-927a-b84f85503bee"
+    ],
+    "expected_answer": "KIT DETAILS Make of testing kit: Date of calibration: Date of Testing/Measurement: Ambient temperature: Permissible Limits Tan 8 0.007 (max.) and Rate of rise in Tan Delta 0.001 per year (max) Deviation of Capacitance value from factory value should be within + 5% of the rated value 1."
+  },
+  {
+    "id": "auto-57",
+    "question": "According to the rules, what does the document say about: \"The magnetization current at rated Knee Point Voltage...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "abcd29ac-63d5-411c-ba63-5db5bd609c98"
+    ],
+    "expected_answer": "The magnetization current at rated Knee Point Voltage should not be more than the specified/designed value."
+  },
+  {
+    "id": "auto-58",
+    "question": "According to the rules, what does the document say about: \"A curve can be drawn between applied voltage...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "abcd29ac-63d5-411c-ba63-5db5bd609c98"
+    ],
+    "expected_answer": "A curve can be drawn between applied voltage and magnetizing current From the curve it can be implied that up to rated KPV (Knee Point Voltage), the VI curve should be almost a straight line."
+  },
+  {
+    "id": "auto-59",
+    "question": "According to the rules, what does the document say about: \"There should be no joints in testing leads/cables....\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "abcd29ac-63d5-411c-ba63-5db5bd609c98"
+    ],
+    "expected_answer": "There should be no joints in testing leads/cables."
+  },
+  {
+    "id": "auto-60",
+    "question": "According to the rules, what does the document say about: \"There should be no joints in testing leads/cables....\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c4074c69-b716-40ce-b2c0-90f88a456fb9"
+    ],
+    "expected_answer": "There should be no joints in testing leads/cables."
+  },
+  {
+    "id": "auto-61",
+    "question": "According to the rules, what does the document say about: \"It should be ensured that whole testing equipment...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c4074c69-b716-40ce-b2c0-90f88a456fb9"
+    ],
+    "expected_answer": "It should be ensured that whole testing equipment along with testing procedures are available at testing site."
+  },
+  {
+    "id": "auto-62",
+    "question": "According to the rules, what does the document say about: \"Testing must be carried out in presence of...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c4074c69-b716-40ce-b2c0-90f88a456fb9"
+    ],
+    "expected_answer": "Testing must be carried out in presence of testing personnel only Procedure:- 1) Make connections 2) Keep the remaining secondary cores open."
+  },
+  {
+    "id": "auto-63",
+    "question": "According to the rules, what does the document say about: \"5) Measure the current drawn by the CT...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c4074c69-b716-40ce-b2c0-90f88a456fb9"
+    ],
+    "expected_answer": "5) Measure the current drawn by the CT secondary core at respective applied voltages and record the test results 6) Test should be carried out for all ratios of each protection core."
+  },
+  {
+    "id": "auto-64",
+    "question": "According to the rules, what does the document say about: \"7) Test should be carried out upto 110%...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c4074c69-b716-40ce-b2c0-90f88a456fb9"
+    ],
+    "expected_answer": "7) Test should be carried out upto 110% of the calculated Vk."
+  },
+  {
+    "id": "auto-65",
+    "question": "According to the rules, what does the document say about: \"Acceptance Criteria 1) Excitation Current measured at specified...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c4074c69-b716-40ce-b2c0-90f88a456fb9"
+    ],
+    "expected_answer": "Acceptance Criteria 1) Excitation Current measured at specified knee point voltage shall be less than the value given on name plate."
+  },
+  {
+    "id": "auto-66",
+    "question": "According to the rules, what does the document say about: \"2) Excitation current measured at 110%of knee point...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "c4074c69-b716-40ce-b2c0-90f88a456fb9"
+    ],
+    "expected_answer": "2) Excitation current measured at 110%of knee point voltage should be equal to or less than"
+  },
+  {
+    "id": "auto-67",
+    "question": "According to the rules, what does the document say about: \"specified knee point voltage shall be less than...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "b9a45c94-86aa-4bfc-9617-30e0ff9cd18a"
+    ],
+    "expected_answer": "specified knee point voltage shall be less than the value given on name plate."
+  },
+  {
+    "id": "auto-68",
+    "question": "According to the rules, what does the document say about: \"2) Excitation current measured at 110%of knee point...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "b9a45c94-86aa-4bfc-9617-30e0ff9cd18a"
+    ],
+    "expected_answer": "2) Excitation current measured at 110%of knee point voltage should be equal to or less than 1.5 times the excitation current measured at 100%."
+  },
+  {
+    "id": "auto-69",
+    "question": "According to the rules, what does the document say about: \"Mu-Metal: Since Mu Metal has excellent excitation characteristics...\"?",
+    "expected_document_ids": [
+      "58a49150-2e2c-4aa8-a471-bbcaafbd4b73"
+    ],
+    "expected_chunk_ids": [
+      "5dbfb679-5edb-4a33-896c-e1341630065a"
+    ],
+    "expected_answer": "Mu-Metal: Since Mu Metal has excellent excitation characteristics over CRGO, we do not need to reduce the operating flux density however it is practically impossible to have such a small cross section area of the core in view of manufacturing feasibility and hence we need to increase cross sectional area of the CT Core for mechanical rigidity during manufacturing."
+  },
+  {
+    "id": "auto-70",
+    "question": "According to the rules, what does the document say about: \"During normal operation, an arrester should have no...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "38c4dd08-7a04-4491-b6b2-7c4f08c95e93"
+    ],
+    "expected_answer": "During normal operation, an arrester should have no negative effect on the power system."
+  },
+  {
+    "id": "auto-71",
+    "question": "According to the rules, what does the document say about: \"Moreover, the arrester must be able to withstand...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "38c4dd08-7a04-4491-b6b2-7c4f08c95e93"
+    ],
+    "expected_answer": "Moreover, the arrester must be able to withstand typical surges without incurring any damage."
+  },
+  {
+    "id": "auto-72",
+    "question": "According to the rules, what does the document say about: \"The voltage rating of the arrestors should be...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "4385d1c5-0f8e-4cf9-9735-6def1fdefbb0"
+    ],
+    "expected_answer": "The voltage rating of the arrestors should be greater than the maximum sound phase to ground voltage.The lower the arrester voltage rating, the lower the discharge voltage, and the better the protection of the insulation system."
+  },
+  {
+    "id": "auto-73",
+    "question": "According to the rules, what does the document say about: \"Clearance shall be dimensioned to withstand the required...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "f09b8567-e6fd-42d4-99c1-648b9f6f0d7a"
+    ],
+    "expected_answer": "Clearance shall be dimensioned to withstand the required impulse withstand voltage, 9."
+  },
+  {
+    "id": "auto-74",
+    "question": "According to the rules, what does the document say about: \"- Max Partial Discharge (All Systems): The Maximum...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "fb326469-8917-4176-a778-c10b2a2f636d"
+    ],
+    "expected_answer": "- Max Partial Discharge (All Systems): The Maximum Partial Discharge, when energized at 1.05 times MCOV, must not exceed 50 Pico-coulombs."
+  },
+  {
+    "id": "auto-75",
+    "question": "According to the rules, what does the document say about: \"Seal Leakage check test 5....\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "57023226-6b24-4c3f-a1a2-1640877b130b"
+    ],
+    "expected_answer": "Seal Leakage check test 5."
+  },
+  {
+    "id": "auto-76",
+    "question": "According to the rules, what does the document say about: \"Special Seal leakage test for a duration of...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "57023226-6b24-4c3f-a1a2-1640877b130b"
+    ],
+    "expected_answer": "Special Seal leakage test for a duration of 24 hrs, to check the water penetration, on any one"
+  },
+  {
+    "id": "auto-77",
+    "question": "According to the rules, what does the document say about: \"Special Seal leakage test for a duration of...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "abc197e3-8da2-4bc9-a4bb-c51dc8c652cd"
+    ],
+    "expected_answer": "Special Seal leakage test for a duration of 24 hrs, to check the water penetration, on any one randomly selected sample from every 50 (Fifty) or below nos."
+  },
+  {
+    "id": "auto-78",
+    "question": "According to the rules, what does the document say about: \"of LA offered for inspection, shall be carried...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "abc197e3-8da2-4bc9-a4bb-c51dc8c652cd"
+    ],
+    "expected_answer": "of LA offered for inspection, shall be carried out and report shall be submitted."
+  },
+  {
+    "id": "auto-79",
+    "question": "According to the rules, what does the document say about: \"Leakage Current Measurement 5.3....\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "abc197e3-8da2-4bc9-a4bb-c51dc8c652cd"
+    ],
+    "expected_answer": "Leakage Current Measurement 5.3."
+  },
+  {
+    "id": "auto-80",
+    "question": "According to the rules, what does the document say about: \"Corrective Action — Lightening Arrester to be replaced...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "abc197e3-8da2-4bc9-a4bb-c51dc8c652cd"
+    ],
+    "expected_answer": "Corrective Action — Lightening Arrester to be replaced immediately."
+  },
+  {
+    "id": "auto-81",
+    "question": "According to the rules, what does the document say about: \"Corrective Action — Lightening Arrester to be replaced...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6bf2013f-6562-4572-98e1-4778eb2923a0"
+    ],
+    "expected_answer": "Corrective Action — Lightening Arrester to be replaced immediately."
+  },
+  {
+    "id": "auto-82",
+    "question": "According to the rules, what does the document say about: \"5.3 B - Surge Counter Test Objective: This...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6bf2013f-6562-4572-98e1-4778eb2923a0"
+    ],
+    "expected_answer": "5.3 B - Surge Counter Test Objective: This test is done to check the healthiness of Lightening Arrester counter Procedure: Continuity of the counter should be checked for confirming its healthiness."
+  },
+  {
+    "id": "auto-83",
+    "question": "According to the rules, what does the document say about: \"The kit should be properly earthed as per...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6bf2013f-6562-4572-98e1-4778eb2923a0"
+    ],
+    "expected_answer": "The kit should be properly earthed as per the recommendations of the kit suppliers."
+  },
+  {
+    "id": "auto-84",
+    "question": "According to the rules, what does the document say about: \"Clamp on type CT should be placed above...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6bf2013f-6562-4572-98e1-4778eb2923a0"
+    ],
+    "expected_answer": "Clamp on type CT should be placed above the S.A."
+  },
+  {
+    "id": "auto-85",
+    "question": "According to the rules, what does the document say about: \"monitor to pick up total leakage current....\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6bf2013f-6562-4572-98e1-4778eb2923a0"
+    ],
+    "expected_answer": "monitor to pick up total leakage current."
+  },
+  {
+    "id": "auto-86",
+    "question": "According to the rules, what does the document say about: \"Measurement should be carried out at room temperature...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "fd4368b6-ce4a-456d-a3f1-b1c1fa3ff960"
+    ],
+    "expected_answer": "Measurement should be carried out at room temperature from 30°C to 50°C and RH> 50%."
+  },
+  {
+    "id": "auto-87",
+    "question": "According to the rules, what does the document say about: \"Interpretation of test results: ZnO Surge Arrester continuously...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "fd4368b6-ce4a-456d-a3f1-b1c1fa3ff960"
+    ],
+    "expected_answer": "Interpretation of test results: ZnO Surge Arrester continuously conducts a small leakage current (Fig."
+  },
+  {
+    "id": "auto-88",
+    "question": "According to the rules, what does the document say about: \"The resistiveComponent of this leakage current may increase...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "fd4368b6-ce4a-456d-a3f1-b1c1fa3ff960"
+    ],
+    "expected_answer": "The resistiveComponent of this leakage current may increase with time due to different stresses causingAgeing and finally cause arrester failure."
+  },
+  {
+    "id": "auto-89",
+    "question": "According to the rules, what does the document say about: \"The value of Third Harmonic Resistive current shall...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "fd4368b6-ce4a-456d-a3f1-b1c1fa3ff960"
+    ],
+    "expected_answer": "The value of Third Harmonic Resistive current shall be less than 30 pA."
+  },
+  {
+    "id": "auto-90",
+    "question": "According to the rules, what does the document say about: \"This test is to be followed by IR...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "b1e6b300-8a02-45c3-9d5b-757783ac563e"
+    ],
+    "expected_answer": "This test is to be followed by IR measurement / C & Tan-d measurement shall indicate healthiness of S.A."
+  },
+  {
+    "id": "auto-91",
+    "question": "According to the rules, what does the document say about: \"This test is to be followed by IR...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6fb26735-f5fa-4a70-b8cf-60dd1f96f1f1"
+    ],
+    "expected_answer": "This test is to be followed by IR measurement / C & Tan-d measurement shall indicate healthiness of S.A."
+  },
+  {
+    "id": "auto-92",
+    "question": "According to the rules, what does the document say about: \"Test Frequency for Leakage Current Measurement: This test...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6fb26735-f5fa-4a70-b8cf-60dd1f96f1f1"
+    ],
+    "expected_answer": "Test Frequency for Leakage Current Measurement: This test is performed half-yearly (once before and once after the monsoon)."
+  },
+  {
+    "id": "auto-93",
+    "question": "According to the rules, what does the document say about: \"Remark: This is carried out by the O&M...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6fb26735-f5fa-4a70-b8cf-60dd1f96f1f1"
+    ],
+    "expected_answer": "Remark: This is carried out by the O&M (Operations & Maintenance) team."
+  },
+  {
+    "id": "auto-94",
+    "question": "According to the rules, what does the document say about: \"Acceptable Limit for Leakage Measurement (New LA): The...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6fb26735-f5fa-4a70-b8cf-60dd1f96f1f1"
+    ],
+    "expected_answer": "Acceptable Limit for Leakage Measurement (New LA): The permissible limit is up to 30 microamps (microamps)."
+  },
+  {
+    "id": "auto-95",
+    "question": "According to the rules, what does the document say about: \"Acceptable Limit for Leakage Measurement (In-Service LA): Up...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6fb26735-f5fa-4a70-b8cf-60dd1f96f1f1"
+    ],
+    "expected_answer": "Acceptable Limit for Leakage Measurement (In-Service LA): Up to 150 microamps: This is considered NORMAL."
+  },
+  {
+    "id": "auto-96",
+    "question": "According to the rules, what does the document say about: \"The required action is to take stack-wise IR...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6fb26735-f5fa-4a70-b8cf-60dd1f96f1f1"
+    ],
+    "expected_answer": "The required action is to take stack-wise IR values and replace the faulty stack of the LA."
+  },
+  {
+    "id": "auto-97",
+    "question": "According to the rules, what does the document say about: \"The required action is to take stack-wise IR...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6979c181-462a-4369-a36e-28d95f402a9d"
+    ],
+    "expected_answer": "The required action is to take stack-wise IR values and replace the faulty stack of the LA."
+  },
+  {
+    "id": "auto-98",
+    "question": "According to the rules, what does the document say about: \"The required action is to replace the complete...\"?",
+    "expected_document_ids": [
+      "715c0b70-bc24-442f-9fe4-86476ddcc2e3"
+    ],
+    "expected_chunk_ids": [
+      "6979c181-462a-4369-a36e-28d95f402a9d"
+    ],
+    "expected_answer": "The required action is to replace the complete LA."
+  },
+  {
+    "id": "auto-99",
+    "question": "According to the rules, what does the document say about: \"Switching Impulse voltage withstand test (for 400kV) In...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "0fb57b40-e9e7-4098-8fa7-173c002b602c"
+    ],
+    "expected_answer": "Switching Impulse voltage withstand test (for 400kV) In case type tests are conducted earlier than 5 years, the tests shall be carried out by manufacturer in the presence of MSETCL representative, free of cost, before submission of equipment drawing for approval Rule Block: Special Tests for"
+  },
+  {
+    "id": "auto-100",
+    "question": "According to the rules, what does the document say about: \"years, the tests shall be carried out by...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "41d2cdf1-08b5-4f3c-8f43-1674ac825781"
+    ],
+    "expected_answer": "years, the tests shall be carried out by manufacturer in the presence of MSETCL representative, free of cost, before submission of equipment drawing for approval Rule Block: Special Tests for Potential Transformers (as per IS 3156 Parts-I to III & IEC 60044-2) 1."
+  },
+  {
+    "id": "auto-101",
+    "question": "According to the rules, what does the document say about: \"Precaution should be taken that the wire connected...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "d069531b-8539-46d3-b7b3-59e20eac9b31"
+    ],
+    "expected_answer": "Precaution should be taken that the wire connected to line terminal of insulation tester is free from any type of earth."
+  },
+  {
+    "id": "auto-102",
+    "question": "According to the rules, what does the document say about: \"The voltage range should be selected as per...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "d069531b-8539-46d3-b7b3-59e20eac9b31"
+    ],
+    "expected_answer": "The voltage range should be selected as per format given below."
+  },
+  {
+    "id": "auto-103",
+    "question": "According to the rules, what does the document say about: \"Voltage should be injected usually for 1 min,...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "d069531b-8539-46d3-b7b3-59e20eac9b31"
+    ],
+    "expected_answer": "Voltage should be injected usually for 1 min, or till the measurement become steady whichever is earlier."
+  },
+  {
+    "id": "auto-104",
+    "question": "According to the rules, what does the document say about: \"While measuring the IR values between Primary to...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "d069531b-8539-46d3-b7b3-59e20eac9b31"
+    ],
+    "expected_answer": "While measuring the IR values between Primary to Earth, the Neutral terminal of primary winding “N” must be disconnected from earth terminal."
+  },
+  {
+    "id": "auto-105",
+    "question": "According to the rules, what does the document say about: \"No of testing kit: Date of last calibration...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "d069531b-8539-46d3-b7b3-59e20eac9b31"
+    ],
+    "expected_answer": "No of testing kit: Date of last calibration of the kit: Date of Testing/Measurement: Ambient temp in °C: Safety precaution: During testing “Do not touch the live Part”."
+  },
+  {
+    "id": "auto-106",
+    "question": "According to the rules, what does the document say about: \"last calibration of the kit: Date of Testing/Measurement:...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "0c6d8e57-4711-4778-b45e-0db6ce545438"
+    ],
+    "expected_answer": "last calibration of the kit: Date of Testing/Measurement: Ambient temp in °C: Safety precaution: During testing “Do not touch the live Part”."
+  },
+  {
+    "id": "auto-107",
+    "question": "According to the rules, what does the document say about: \"Also, while carrying out the test for Core...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "0c6d8e57-4711-4778-b45e-0db6ce545438"
+    ],
+    "expected_answer": "Also, while carrying out the test for Core to Earth and Core to Core measurement, the voltage range on earth tester should be kept at range of I kV."
+  },
+  {
+    "id": "auto-108",
+    "question": "According to the rules, what does the document say about: \"This is used when specimen do not have...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "248ef829-d55b-4416-999c-905ec03ddb57"
+    ],
+    "expected_answer": "This is used when specimen do not have two specific points (isolated from ground) for Tan Delta measurement."
+  },
+  {
+    "id": "auto-109",
+    "question": "According to the rules, what does the document say about: \"Precautions ° There should be no joints in...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "248ef829-d55b-4416-999c-905ec03ddb57"
+    ],
+    "expected_answer": "Precautions ° There should be no joints in testing cables."
+  },
+  {
+    "id": "auto-110",
+    "question": "According to the rules, what does the document say about: \"e Test leads should not touch...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "248ef829-d55b-4416-999c-905ec03ddb57"
+    ],
+    "expected_answer": "e Test leads should not touch"
+  },
+  {
+    "id": "auto-111",
+    "question": "According to the rules, what does the document say about: \"Precautions ° There should be no joints in...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "70662c95-4b6b-4295-8e20-6db9975b5b1a"
+    ],
+    "expected_answer": "Precautions ° There should be no joints in testing cables."
+  },
+  {
+    "id": "auto-112",
+    "question": "According to the rules, what does the document say about: \"e Test leads should not touch any live...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "70662c95-4b6b-4295-8e20-6db9975b5b1a"
+    ],
+    "expected_answer": "e Test leads should not touch any live part."
+  },
+  {
+    "id": "auto-113",
+    "question": "According to the rules, what does the document say about: \"e The ground cable must be connected first...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "70662c95-4b6b-4295-8e20-6db9975b5b1a"
+    ],
+    "expected_answer": "e The ground cable must be connected first and removed at last."
+  },
+  {
+    "id": "auto-114",
+    "question": "According to the rules, what does the document say about: \"e High voltage plugs should be free from...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "70662c95-4b6b-4295-8e20-6db9975b5b1a"
+    ],
+    "expected_answer": "e High voltage plugs should be free from moisture during installation and operation."
+  },
+  {
+    "id": "auto-115",
+    "question": "According to the rules, what does the document say about: \"e It should be ensured that whole testing...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "70662c95-4b6b-4295-8e20-6db9975b5b1a"
+    ],
+    "expected_answer": "e It should be ensured that whole testing equipment along with operational manual of the kit, testing procedures are available at testing site."
+  },
+  {
+    "id": "auto-116",
+    "question": "According to the rules, what does the document say about: \"Testing must be carried out by testing personnel...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "70662c95-4b6b-4295-8e20-6db9975b5b1a"
+    ],
+    "expected_answer": "Testing must be carried out by testing personnel only."
+  },
+  {
+    "id": "auto-117",
+    "question": "According to the rules, what does the document say about: \"e After testing with high voltage (10kV), test...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "70662c95-4b6b-4295-8e20-6db9975b5b1a"
+    ],
+    "expected_answer": "e After testing with high voltage (10kV), test terminals must be grounded before being touched by any personnel."
+  },
+  {
+    "id": "auto-118",
+    "question": "According to the rules, what does the document say about: \"Standard procedure (as specified by the kit manufacturer)...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "959a93e8-fee8-4439-b131-e000adadfb2e"
+    ],
+    "expected_answer": "Standard procedure (as specified by the kit manufacturer) for measuring capacitance and tan delta in charged switchyard/ induced voltage conditions should be followed for measurement of capacitance and tan d values."
+  },
+  {
+    "id": "auto-119",
+    "question": "According to the rules, what does the document say about: \"Make of testing kit: Date of calibration: Date...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "959a93e8-fee8-4439-b131-e000adadfb2e"
+    ],
+    "expected_answer": "Make of testing kit: Date of calibration: Date of Testing/Measurement: Ambient temperature: Permissible Limits Tan Delta 0.007 (max.) and Rate of rise in Tan 5 0.001 per year (max) Deviation of Capacitance value from factory value should be within + 5% of the rated value 1."
+  },
+  {
+    "id": "auto-120",
+    "question": "According to the rules, what does the document say about: \"Test voltages should be as high as possible,...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "113478a0-efde-497f-8d1f-7bdf4f1b7ad8"
+    ],
+    "expected_answer": "Test voltages should be as high as possible, but limited to 10 kV."
+  },
+  {
+    "id": "auto-121",
+    "question": "According to the rules, what does the document say about: \"Test voltage must always be the same as...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "113478a0-efde-497f-8d1f-7bdf4f1b7ad8"
+    ],
+    "expected_answer": "Test voltage must always be the same as prior tests if any comparisons are made."
+  },
+  {
+    "id": "auto-122",
+    "question": "According to the rules, what does the document say about: \"Above 0.011: The required action is to Replace...\"?",
+    "expected_document_ids": [
+      "d9459032-fe74-4ca8-a763-de5e70e6662b"
+    ],
+    "expected_chunk_ids": [
+      "0e392273-b2ec-406b-95ef-476089d7f135"
+    ],
+    "expected_answer": "Above 0.011: The required action is to Replace the PT (Potential Transformer)."
+  },
+  {
+    "id": "auto-123",
+    "question": "According to the rules, what does the document say about: \"Manufacturer’s Name Name of the Manufacturer Manufacturer’s Serial...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "5c14a2ff-7fbd-471f-97ef-bc0c856448fd"
+    ],
+    "expected_answer": "Manufacturer’s Name Name of the Manufacturer Manufacturer’s Serial Number Identification of the specific transformer Year of Manufacturer Manufacturing Year Number of Phases Single phase / Three phase Rated kVA For multi-winding transformers, the rated KVA of each winding shall be given i.e."
+  },
+  {
+    "id": "auto-124",
+    "question": "According to the rules, what does the document say about: \"The reference power should always be given for...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "5c14a2ff-7fbd-471f-97ef-bc0c856448fd"
+    ],
+    "expected_answer": "The reference power should always be given for multi-winding transformers."
+  },
+  {
+    "id": "auto-125",
+    "question": "According to the rules, what does the document say about: \"For efficient flux linking between these windings, one...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "b4a42cfb-bd83-4764-9e84-c045326e6b10"
+    ],
+    "expected_answer": "For efficient flux linking between these windings, one low reluctance magnetic path common to all windings should be provided in the transformer."
+  },
+  {
+    "id": "auto-126",
+    "question": "According to the rules, what does the document say about: \"c) Windings: The windings consist of the current-carrying...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "b4a42cfb-bd83-4764-9e84-c045326e6b10"
+    ],
+    "expected_answer": "c) Windings: The windings consist of the current-carrying conductors wound around the sections of the core, and these must be properly insulated, supported and cooled to withstand operational and test conditions."
+  },
+  {
+    "id": "auto-127",
+    "question": "According to the rules, what does the document say about: \"This should be used in practice....\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "98b706b0-b1df-42b1-8323-12b7c2f1b24a"
+    ],
+    "expected_answer": "This should be used in practice."
+  },
+  {
+    "id": "auto-128",
+    "question": "According to the rules, what does the document say about: \"Ynyd1 represents \"Three winding transformer with Star connected...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "72aca799-2a50-4b8c-aab6-75be83cc0c9b"
+    ],
+    "expected_answer": "Ynyd1 represents \"Three winding transformer with Star connected neutral earthed HV, star connected MV which are in phase with each other but Lagging LV by 30 deg.\" 1.1 G Technical Specifications used in MSETCI The transformer shall conform to the PRINCIPAL TECHNICAL PARAMETERS indicated as below."
+  },
+  {
+    "id": "auto-129",
+    "question": "According to the rules, what does the document say about: \"It is mounted on wheels placed on rails,...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "72aca799-2a50-4b8c-aab6-75be83cc0c9b"
+    ],
+    "expected_answer": "It is mounted on wheels placed on rails, making it mobile for maintenance or relocation purposes."
+  },
+  {
+    "id": "auto-130",
+    "question": "According to the rules, what does the document say about: \"mounted on wheels placed on rails, making it...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "99d13a07-3126-4465-b7e8-85ed763286a2"
+    ],
+    "expected_answer": "mounted on wheels placed on rails, making it mobile for maintenance or relocation purposes."
+  },
+  {
+    "id": "auto-131",
+    "question": "According to the rules, what does the document say about: \"The continuous loading of the winding for both...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "ad39bd74-6c18-4835-b9b6-f69967e59763"
+    ],
+    "expected_answer": "The continuous loading of the winding for both HV and LV sides should not exceed the rated capacity."
+  },
+  {
+    "id": "auto-132",
+    "question": "According to the rules, what does the document say about: \"For flux density, the maximum flux density in...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "a0f89a36-5be8-4615-85d1-6d47300e144b"
+    ],
+    "expected_answer": "For flux density, the maximum flux density in any part of the core and yoke at rated MVA, normal voltage, and frequency under 10 percent continuous overvoltage conditions shall not exceed 1.9 Tesla."
+  },
+  {
+    "id": "auto-133",
+    "question": "According to the rules, what does the document say about: \"1) with 1.1 times the rated voltage, the...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "a0f89a36-5be8-4615-85d1-6d47300e144b"
+    ],
+    "expected_answer": "1) with 1.1 times the rated voltage, the maximum flux density shall still not exceed 1.9 Tesla."
+  },
+  {
+    "id": "auto-134",
+    "question": "According to the rules, what does the document say about: \"At a test voltage of 364 kV rms...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "7063bbec-2fa4-4c5a-aa37-3e87cc7a7f99"
+    ],
+    "expected_answer": "At a test voltage of 364 kV rms to ground, the maximum partial discharge level should not exceed 500 pico-coulombs."
+  },
+  {
+    "id": "auto-135",
+    "question": "According to the rules, what does the document say about: \"The maximum permissible temperature rise over the specified...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "13def150-574e-4082-b15e-afd2351f6420"
+    ],
+    "expected_answer": "The maximum permissible temperature rise over the specified ambient temperature is as follows: For oil top temperature measured by thermometer: 50°C For winding temperature measured by resistance: 60°C The minimum clearance in air for the transformer is specified as follows: For the high-voltage (HV) side, the phase-to-phase clearance should be 4000 mm, and the phase-to-ground clearance should be 3500 mm."
+  },
+  {
+    "id": "auto-136",
+    "question": "According to the rules, what does the document say about: \"For the intermediate-voltage (IV) side, the phase-to-phase clearance...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "13def150-574e-4082-b15e-afd2351f6420"
+    ],
+    "expected_answer": "For the intermediate-voltage (IV) side, the phase-to-phase clearance should be 2000 mm, and the phase-to-ground clearance should be 1800 mm."
+  },
+  {
+    "id": "auto-137",
+    "question": "According to the rules, what does the document say about: \"For the low-voltage (LV) side, the phase-to-phase clearance...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "13def150-574e-4082-b15e-afd2351f6420"
+    ],
+    "expected_answer": "For the low-voltage (LV) side, the phase-to-phase clearance should be 700 mm, and the phase-to-ground clearance should be 660 mm."
+  },
+  {
+    "id": "auto-138",
+    "question": "According to the rules, what does the document say about: \"The bimetallic terminal connectors to be supplied by...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "04c2eb46-c387-4fed-a1fd-afae54a3f11d"
+    ],
+    "expected_answer": "The bimetallic terminal connectors to be supplied by the tenderer for jumper connection will be of the following specifications: For the HV terminal, they should be suitable for twin moose or AAAC"
+  },
+  {
+    "id": "auto-139",
+    "question": "According to the rules, what does the document say about: \"terminal connectors to be supplied by the tenderer...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "d133e9b1-082e-4487-9fb1-d86176c61b0e"
+    ],
+    "expected_answer": "terminal connectors to be supplied by the tenderer for jumper connection will be of the following specifications: For the HV terminal, they should be suitable for twin moose or AAAC 560 sq.mm conductors with a sub-conductor spacing of 450 mm, allowing for both vertical and horizontal take-off (universal type)."
+  },
+  {
+    "id": "auto-140",
+    "question": "According to the rules, what does the document say about: \"For the IV terminal, they should be suitable...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "d133e9b1-082e-4487-9fb1-d86176c61b0e"
+    ],
+    "expected_answer": "For the IV terminal, they should be suitable for twin moose or AAAC 560 sq.mm conductors with a spacing of 350 mm, again supporting vertical or horizontal take-off (universal type)."
+  },
+  {
+    "id": "auto-141",
+    "question": "According to the rules, what does the document say about: \"E) Alarms: Hydrogen -2 Programmable Alarm levels, with...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "d15ec6b6-a89c-4bec-b5c9-186e64705aea"
+    ],
+    "expected_answer": "E) Alarms: Hydrogen -2 Programmable Alarm levels, with corresponding NO/NC solid state relays, for (High / Very High) Water — 2 Programmable Alarm levels, with corresponding NO/NC solid state relays, for (High / Very High) F) Environment: Exterior enclosure and components shall be made of corrosion-proof material to IP 56 or better."
+  },
+  {
+    "id": "auto-142",
+    "question": "According to the rules, what does the document say about: \"Optional RS-485, wireless RS—232 and Ethernet configurations must...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "8aad7059-7a26-4b38-9b51-5e92d2dd9e8e"
+    ],
+    "expected_answer": "Optional RS-485, wireless RS—232 and Ethernet configurations must be available."
+  },
+  {
+    "id": "auto-143",
+    "question": "According to the rules, what does the document say about: \"I) Systems which do not indicate the absolute...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "8aad7059-7a26-4b38-9b51-5e92d2dd9e8e"
+    ],
+    "expected_answer": "I) Systems which do not indicate the absolute values (and trend) of Hydrogen Content and Moisture (that is indicating/sensing only the composite values) are not acceptable."
+  },
+  {
+    "id": "auto-144",
+    "question": "According to the rules, what does the document say about: \"| IS:2026 (Part-I)-1984 | | 32 | Oil...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "080861bd-8cec-4c1b-b5a3-bbe02a1d4896"
+    ],
+    "expected_answer": "| IS:2026 (Part-I)-1984 | | 32 | Oil leakage test on transformer tank."
+  },
+  {
+    "id": "auto-145",
+    "question": "According to the rules, what does the document say about: \"To confirm sealing effectiveness, an **oil leakage test...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "40b5b7f3-a256-4daa-ac4c-62727b302a53"
+    ],
+    "expected_answer": "To confirm sealing effectiveness, an **oil leakage test on the transformer tank** (IS:2026 Part-I, 1984) is carried out."
+  },
+  {
+    "id": "auto-146",
+    "question": "According to the rules, what does the document say about: \"No.** | **Additional Tests** | **Reference Standard** |...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "40b5b7f3-a256-4daa-ac4c-62727b302a53"
+    ],
+    "expected_answer": "No.** | **Additional Tests** | **Reference Standard** | | ----------- | -------------------- | ---------------------- | | 1 | Oil Leakage Test | IS:2026 (Part-I)-1984 | | 2 | Vacuum Test | IS:2026 (Part-I)-1984 | | 3 | Pressure Test | IS:2026 (Part-I)-1984 | OR There are three additional tests specified for transformers as per the IS:2026"
+  },
+  {
+    "id": "auto-147",
+    "question": "According to the rules, what does the document say about: \"Oil Leakage Test – This test ensures that...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "90daa9bb-1520-4681-a9c2-037ed34fda5f"
+    ],
+    "expected_answer": "Oil Leakage Test – This test ensures that the transformer is completely sealed and that there is no leakage of insulating oil from any part of the tank or fittings."
+  },
+  {
+    "id": "auto-148",
+    "question": "According to the rules, what does the document say about: \"Vacuum Test – This test checks the mechanical...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "90daa9bb-1520-4681-a9c2-037ed34fda5f"
+    ],
+    "expected_answer": "Vacuum Test – This test checks the mechanical strength and tightness of the transformer tank and its components under vacuum conditions, ensuring that no deformation or leakage occurs."
+  },
+  {
+    "id": "auto-149",
+    "question": "According to the rules, what does the document say about: \"Pressure Test – This test verifies the tank’s...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "90daa9bb-1520-4681-a9c2-037ed34fda5f"
+    ],
+    "expected_answer": "Pressure Test – This test verifies the tank’s ability to withstand internal pressure without any leakage or permanent deformation, confirming the structural integrity of the transformer."
+  },
+  {
+    "id": "auto-150",
+    "question": "According to the rules, what does the document say about: \"440V, 3 phase variable source Precautions: The voltage...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "600a6c1a-1c03-49d5-ad4e-43aa068ce0db"
+    ],
+    "expected_answer": "440V, 3 phase variable source Precautions: The voltage should be applied only in the High voltage winding in order to avoid unsafe voltage."
+  },
+  {
+    "id": "auto-151",
+    "question": "According to the rules, what does the document say about: \"Ensure the isolation of Transformer from High Voltage...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "600a6c1a-1c03-49d5-ad4e-43aa068ce0db"
+    ],
+    "expected_answer": "Ensure the isolation of Transformer from High Voltage & Low voltage side with physical inspection of open condition of the concerned isolators/Disconnector."
+  },
+  {
+    "id": "auto-152",
+    "question": "According to the rules, what does the document say about: \"The turn ratio tolerance should be within 0.5...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "fd4b60c9-cc41-4c27-a5d3-f228d0767100"
+    ],
+    "expected_answer": "The turn ratio tolerance should be within 0.5 % of the nameplate specifications."
+  },
+  {
+    "id": "auto-153",
+    "question": "According to the rules, what does the document say about: \"If the phase-to-neutral voltage is not explicitly indicated...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "fd4b60c9-cc41-4c27-a5d3-f228d0767100"
+    ],
+    "expected_answer": "If the phase-to-neutral voltage is not explicitly indicated in the nameplate, then the rated phase-to-neutral voltage should be calculated by dividing the phase- to-phase voltage by 1.732."
+  },
+  {
+    "id": "auto-154",
+    "question": "According to the rules, what does the document say about: \"in the nameplate, then the rated phase-to-neutral voltage...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "07f43201-05ad-4188-84f4-127cfb77f6ef"
+    ],
+    "expected_answer": "in the nameplate, then the rated phase-to-neutral voltage should be calculated by dividing the phase- to-phase voltage by 1.732."
+  },
+  {
+    "id": "auto-155",
+    "question": "According to the rules, what does the document say about: \"Out-of-tolerance readings should be compared with prior tests...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "07f43201-05ad-4188-84f4-127cfb77f6ef"
+    ],
+    "expected_answer": "Out-of-tolerance readings should be compared with prior tests because in some instances, the design turns ratio may vary from the nameplate voltage ratio on some taps because of the need to utilize an incremental number of winding tums to make up the taps while nameplate voltage increments may not exactly correspond."
+  },
+  {
+    "id": "auto-156",
+    "question": "According to the rules, what does the document say about: \"Ratio measurements must be made on all taps...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "07f43201-05ad-4188-84f4-127cfb77f6ef"
+    ],
+    "expected_answer": "Ratio measurements must be made on all taps to confirm the proper alignment and operation of the tap changers."
+  },
+  {
+    "id": "auto-157",
+    "question": "According to the rules, what does the document say about: \"It should be noted that, on transformers with...\"?",
+    "expected_document_ids": [
+      "442fc9eb-1299-44f3-8792-01b2eb38c7ad"
+    ],
+    "expected_chunk_ids": [
+      "07f43201-05ad-4188-84f4-127cfb77f6ef"
+    ],
+    "expected_answer": "It should be noted that, on transformers with OLTC that operate on positions bridging two tap contacts (Check the nameplate chart for tap connections), there will be a circulating current in the tap section being bridged."
+  }
+]
